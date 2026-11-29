@@ -1,15 +1,39 @@
 ---
 layout: default
-title: Firehose — November 28, 2026
+title: Firehose — November 29, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-11-28
+# Daily CTI Firehose — 2026-11-29
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://images.contentstack.io/v3/assets/bltabe50a4554f8e97f/bltbffeb353a7d8347b/6ad7a908931bb235dc2634cc/HHC26_19.10_1Web_890x890.jpg" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33544" target="_blank" rel="noopener">Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Sun, 29 Nov 2026 09:24:12 GMT</div>
+    <p>Holiday Hack Challenge 2026 is Now Open, Author: Didier Stevens</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33542" target="_blank" rel="noopener">&amp;#x26;#xa;YARA-X 1.24.0 &amp;#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Sun, 29 Nov 2026 09:23:32 GMT</div>
+    <p>YARA-X 1.24.0 &amp; YARA-X 1.25.0 Release, Author: Didier Stevens</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33540" target="_blank" rel="noopener">Wireshark 4.6.10 Released, (Sun, Nov 29th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Sun, 29 Nov 2026 09:21:14 GMT</div>
+    <p>Wireshark 4.6.10 Released, Author: Didier Stevens</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte7893676670a76d5/6aa13f3e0a3bef09c363535c/Data_security(1800)_ber1a_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
@@ -107,7 +131,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyber-risk/bot-world-just-living" target="_blank" rel="noopener">It&#x27;s a Bot World. We&#x27;re Just Living in It</a></h3>
     <div class="meta">Dark Reading · Wed, 25 Nov 2026 15:20:27 GMT</div>
@@ -120,6 +144,14 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide" target="_blank" rel="noopener">Cyber Insurers See New Divide: AI Defense &#x27;Haves&#x27; &amp;amp; &#x27;Have Nots&#x27;</a></h3>
     <div class="meta">Dark Reading · Wed, 25 Nov 2026 15:00:00 GMT</div>
     <p>Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7c4a998794182807/69cdf0ad19dc583a4e26ec0f/conference1800_sebastien_bonaime_alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years" target="_blank" rel="noopener">AI Is Exposing Problems Security Has Lived With for Years</a></h3>
+    <div class="meta">Dark Reading · Wed, 25 Nov 2026 14:06:06 GMT</div>
+    <p>At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.</p>
   </div>
 </li>
 <li class="card">
@@ -139,11 +171,19 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33554" target="_blank" rel="noopener">ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Wed, 25 Nov 2026 02:00:03 GMT</div>
-    <p>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</p>
+    <p>ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, Author: Johannes Ullrich</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt64c5b91d356b8f36/695dcdfe65f0530fe8307f73/2WE59B9.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking" target="_blank" rel="noopener">What Chasing the Holy Grail of Hacking Was Like</a></h3>
+    <div class="meta">Dark Reading · Tue, 24 Nov 2026 23:30:19 GMT</div>
+    <p>Xint.io&#x27;s Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.</p>
   </div>
 </li>
 <li class="card">
@@ -207,15 +247,15 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33550" target="_blank" rel="noopener">Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)</a></h3>
     <div class="meta">SANS Internet Storm Center · Tue, 24 Nov 2026 02:32:00 GMT</div>
-    <p>This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this subnet and it is s...</p>
+    <p>Scanning from Subnet 109.160.32.0/24, Author: Guy Bruneau</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33552" target="_blank" rel="noopener">ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Tue, 24 Nov 2026 02:00:04 GMT</div>
-    <p>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</p>
+    <p>ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
@@ -267,11 +307,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33548" target="_blank" rel="noopener">ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, (Mon, Nov 23rd)</a></h3>
     <div class="meta">SANS Internet Storm Center · Mon, 23 Nov 2026 02:00:04 GMT</div>
-    <p>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</p>
+    <p>ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
@@ -279,19 +319,19 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33530" target="_blank" rel="noopener">A brief history of syslog timestamps, (Sun, Nov 22nd)</a></h3>
     <div class="meta">SANS Internet Storm Center · Sun, 22 Nov 2026 18:40:18 GMT</div>
-    <p>BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023. As any of my FOR577 students will tell you, I&#x27;m a fan of ISO-8601 (ok, RFC 3339, too, see below). They&#x27;ll probably also tell you I&#x27;m a firm believe...</p>
+    <p>A brief history of syslog timestamps, Author: Jim Clausing</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt64d615142d7be882/6882572f618f869f048e5227/Agentic_AI_(1800)_Pattara_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt64d615142d7be882/6882572f618f869f048e5227/Agentic_AI_(1800)_Pattara_Alamy.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges" target="_blank" rel="noopener">How Security Vendors Are Tackling Access-Control Challenges for AI Agents</a></h3>
     <div class="meta">Dark Reading · Sat, 21 Nov 2026 01:31:23 GMT</div>
-    <p>Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors&#x27; approaches vary, so CISOs face a choice.</p>
+    <p>CrowdStrike, Okta, Cisco, and other vendors add kill switches and identity checks to keep AI agents within their assigned jobs.</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-flashpoint/1.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-spycloud/1.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/" target="_blank" rel="noopener">CTO of ‘RansomwareHelp’ Indicted for Wire Fraud</a></h3>
     <div class="meta">Krebs on Security · Sat, 21 Nov 2026 00:36:39 +0000</div>
@@ -323,11 +363,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltafa9df51f75884e4/6b007fead61f59302a23c588/nvidia-Benjamin_Fanjoy_-Getty-2304259055.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltafa9df51f75884e4/6b007fead61f59302a23c588/nvidia-Benjamin_Fanjoy_-Getty-2304259055.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry" target="_blank" rel="noopener">What We Missed: Nvidia CEO Scandal Rocks AI Industry</a></h3>
     <div class="meta">Dark Reading · Fri, 20 Nov 2026 17:04:04 GMT</div>
-    <p>In this video, Dark Reading editors discuss some of the news they didn&#x27;t get a chance to cover, from Jensen Huang&#x27;s resignation from Nvidia to Microsoft&#x27;s recent cloud outage.</p>
+    <p>Dark Reading editors discuss some of the news they didn&#x27;t get a chance to cover, from Jensen Huang&#x27;s resignation from Nvidia to Microsoft&#x27;s cloud outage.</p>
   </div>
 </li>
 <li class="card">
@@ -435,19 +475,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33536" target="_blank" rel="noopener">ISC Stormcast For Thursday, November 19th, 2026 https://isc.sans.edu/podcastdetail/10186, (Thu, Nov 19th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Thu, 19 Nov 2026 02:00:03 GMT</div>
-    <p>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://isc.sans.edu/diaryimages/images/Kevin_Truong_pic1.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33534" target="_blank" rel="noopener">Treat Your Honeypot Analysis Like Code: Git, Pull Requests and a Human Gate for AI &amp;#x5b;Guest Diary&amp;#x5d;, (Wed, Nov 18th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Thu, 19 Nov 2026 01:53:48 GMT</div>
-    <p>[This is a Guest Diary by Kevin Truong, an ISC intern as part of the SANS.edu BACS program] Introduction When conducting analysis of honeypot activity, it&#x27;s easy for it to start as a pile of terminal output. The process is manual; screen...</p>
+    <p>ISC Stormcast For Thursday, November 19th, 2026 https://isc.sans.edu/podcastdetail/10186, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
@@ -472,14 +504,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups" target="_blank" rel="noopener">AttackIQ Research Reveals How Iranian Cyber Groups Hand Off Network Access to Enable Destructive Attacks</a></h3>
     <div class="meta">Dark Reading · Wed, 18 Nov 2026 20:38:42 GMT</div>
     <p>Analysis of 20 Iranian state-sponsored threat groups details how espionage, ransomware, and hacktivism intersect in state-backed cyber campaigns.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://isc.sans.edu/diaryimages/images/Screenshot%202026-11-18%20at%202_47_04%E2%80%AFPM.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33532" target="_blank" rel="noopener">Java4Shell, NGINX2Shell and more: Why we are not at &quot;Yellow&quot;, (Wed, Nov 18th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Wed, 18 Nov 2026 19:54:50 GMT</div>
-    <p>About a month ago, we went to Infocon Yellow for the first time in a few years. We decided to address the php2shell vulnerability and alert our readers to its significant impact. Following php2shell, we had a number of vulnerabilities an...</p>
   </div>
 </li>
 <li class="card">
@@ -512,14 +536,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/" target="_blank" rel="noopener">Attackers Used Optimizely to A/B Test Malware on Top Websites</a></h3>
     <div class="meta">Krebs on Security · Wed, 18 Nov 2026 02:52:04 +0000</div>
     <p>At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely , a company that helps websites customize user experiences...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33528" target="_blank" rel="noopener">ISC Stormcast For Wednesday, November 18th, 2026 https://isc.sans.edu/podcastdetail/10184, (Wed, Nov 18th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Wed, 18 Nov 2026 02:00:03 GMT</div>
-    <p>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</p>
   </div>
 </li>
 <li class="card">
@@ -832,22 +848,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer" target="_blank" rel="noopener">Inside an AI Attack Against a US Retailer</a></h3>
     <div class="meta">Dark Reading · Thu, 12 Nov 2026 11:00:00 GMT</div>
     <p>When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6aad3115d0b39df8/6af3b700f317a18a4957378c/Jinan_University-TkKurikawa-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/threat-intelligence/chinese-ai-project-scouts-spies-taiwan-chip-industry" target="_blank" rel="noopener">Chinese AI Project Scouts Spies in Taiwan Chip Industry</a></h3>
-    <div class="meta">Dark Reading · Thu, 12 Nov 2026 01:00:00 GMT</div>
-    <p>The CCP built a Big Data system to scrape reams of information and learn about individuals abroad, to potentially target and exploit them. Think Alice Huang Lite.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc3d52fd595b74813/6af39e0cb6c48b43d1f3dedb/musashi-kojiro-attack-defense-statues-GARAGE38-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cybersecurity-operations/japan-emergency-funding-cybersecurity-ai-assisted-breaches" target="_blank" rel="noopener">Japan Pushes Emergency Funding for Cybersecurity as AI-Assisted Breaches Rise</a></h3>
-    <div class="meta">Dark Reading · Thu, 12 Nov 2026 00:00:00 GMT</div>
-    <p>The package adds public-private cyber responders, an AI-focused team run by the economic ministry, and more leeway to use the government&#x27;s new active cyber-defense powers.</p>
   </div>
 </li>
 <li class="card">
