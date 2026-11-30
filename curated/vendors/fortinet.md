@@ -7,9 +7,25 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: November 29, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: November 30, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/975065558/0/fortinet/blogs~CISO-Predictions-and-the-Threat-Horizon" target="_blank" rel="noopener">2027 CISO Predictions and the Threat Horizon</a></h3>
+    <div class="meta">Fortinet Blog · Mon, 30 Nov 2026 21:00:00 +0000</div>
+    <p>Fortinet’s CISO grades his 2026 predictions and looks ahead to 2027: AI agents as insider risk, machine-speed exploits, quantum urgency and survivability.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/974955752/0/fortinet/blogs~Fortinet-and-AWS-Simplify-Secure-Access-with-FortiSASE-and-Amazon-VPC-SSE-connect" target="_blank" rel="noopener">Fortinet and AWS Simplify Secure Access with FortiSASE and Amazon VPC SSE connect</a></h3>
+    <div class="meta">Fortinet Blog · Mon, 30 Nov 2026 14:00:00 +0000</div>
+    <p>FortiSASE integrates with Amazon VPC SSE connect to simplify secure access to private applications across AWS, hybrid, and multi-cloud environments.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -80,22 +96,6 @@ _Updated: November 29, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/972831824/0/fortinet/blogs~Beyond-the-Kill-Switch-Containing-AI-Agents-at-Machine-Speed" target="_blank" rel="noopener">Beyond the Kill Switch: Containing AI Agents at Machine Speed</a></h3>
     <div class="meta">Fortinet Blog · Wed, 11 Nov 2026 16:00:00 +0000</div>
     <p>Fortinet explores how graduated containment, independent enforcement, and human oversight can limit AI agent harm and preserve business continuity.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/972763319/0/fortinet/blogs~Omdia-Quantifies-the-Business-Value-of-Fortinet-Unified-SASE" target="_blank" rel="noopener">Omdia Quantifies the Business Value of Fortinet Unified SASE</a></h3>
-    <div class="meta">Fortinet Blog · Tue, 10 Nov 2026 15:00:00 +0000</div>
-    <p>Explore Omdia’s economic validation of Fortinet Unified SASE, including modeled cost savings, operational efficiencies, and improved user productivity.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/972693755/0/fortinet/blogs~Analyzing-an-Illegal-Android-Gambling-App-Built-with-Flutter" target="_blank" rel="noopener">Analyzing an Illegal Android Gambling App Built with Flutter</a></h3>
-    <div class="meta">Fortinet Blog · Mon, 9 Nov 2026 14:00:00 +0000</div>
-    <p>FortiGuard Labs analyzes TinstaPorn, an illegal Android gambling app built with Flutter that collects phone numbers, location data, and device information…</p>
   </div>
 </li>
 </ul>
