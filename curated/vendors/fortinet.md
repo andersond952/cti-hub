@@ -7,9 +7,25 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: November 30, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 02, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/975275897/0/fortinet/blogs~Fortinet-to-Join-INTERPOL-General-Assembly-to-Advance-Cybercrime-Disruption" target="_blank" rel="noopener">Fortinet to Join INTERPOL General Assembly to Advance Cybercrime Disruption</a></h3>
+    <div class="meta">Fortinet Blog · Tue, 1 Dec 2026 14:00:00 +0000</div>
+    <p>Fortinet joins the 94th INTERPOL General Assembly to advance public-private collaboration against industrialized cybercrime and AI-enabled threats.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/975230558/0/fortinet/blogs~RealTime-AI-Security-Reasoning-How-Fortinet-Plans-to-Leverage-NVIDIA-Groq-LPX-Across-Inline-Enforcement-and-SecOps" target="_blank" rel="noopener">Real-Time AI Security Reasoning: How Fortinet Plans to Leverage NVIDIA Groq 3 LPX Across Inline Enforcement and SecOps</a></h3>
+    <div class="meta">Fortinet Blog · Tue, 1 Dec 2026 10:00:00 +0000</div>
+    <p>Fortinet and NVIDIA design low-latency AI security for live network traffic, AI agent workflows, and SOC telemetry.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -21,7 +37,7 @@ _Updated: November 30, 2026 • Sources filter: fortinet, fortiguard • Keyword
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
-    <h3><a href="https://feeds.fortinet.com/~/974955752/0/fortinet/blogs~Fortinet-and-AWS-Simplify-Secure-Access-with-FortiSASE-and-Amazon-VPC-SSE-connect" target="_blank" rel="noopener">Fortinet and AWS Simplify Secure Access with FortiSASE and Amazon VPC SSE connect</a></h3>
+    <h3><a href="https://feeds.fortinet.com/~/974955752/0/fortinet/blogs~Fortinet-and-AWS-Simplify-Secure-Access-with-FortiSASE-and-Amazon-VPC-SSE-Connect" target="_blank" rel="noopener">Fortinet and AWS Simplify Secure Access with FortiSASE and Amazon VPC SSE Connect</a></h3>
     <div class="meta">Fortinet Blog · Mon, 30 Nov 2026 14:00:00 +0000</div>
     <p>FortiSASE integrates with Amazon VPC SSE connect to simplify secure access to private applications across AWS, hybrid, and multi-cloud environments.…</p>
   </div>
@@ -53,17 +69,17 @@ _Updated: November 30, 2026 • Sources filter: fortinet, fortiguard • Keyword
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
-    <h3><a href="https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local" target="_blank" rel="noopener">Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local</a></h3>
+    <h3><a href="https://feeds.fortinet.com/~/973288229/0/fortinet/blogs~Issues-Shaping-Cybersecurity-in-Predictions-from-FortiGuard-Labs" target="_blank" rel="noopener">Issues Shaping Cybersecurity in 2027: Predictions from FortiGuard Labs</a></h3>
     <div class="meta">Fortinet Blog · Wed, 18 Nov 2026 14:00:00 +0000</div>
-    <p>At Microsoft Ignite 2026, Fortinet will discuss how FortiGate VM protects sensitive workloads on Azure Local and how FortiManager delivers FortiGuard Security Services locally.…</p>
+    <p>Explore FortiGuard Labs 2027 cybersecurity predictions and how AI, trusted access, and criminal services could reshape threats and defensive priorities.…</p>
   </div>
 </li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
-    <h3><a href="https://feeds.fortinet.com/~/973288229/0/fortinet/blogs~Issues-Shaping-Cybersecurity-in-Predictions-from-FortiGuard-Labs" target="_blank" rel="noopener">Issues Shaping Cybersecurity in 2027: Predictions from FortiGuard Labs</a></h3>
+    <h3><a href="https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local" target="_blank" rel="noopener">Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local</a></h3>
     <div class="meta">Fortinet Blog · Wed, 18 Nov 2026 14:00:00 +0000</div>
-    <p>Explore FortiGuard Labs 2027 cybersecurity predictions and how AI, trusted access, and criminal services could reshape threats and defensive priorities.…</p>
+    <p>At Microsoft Ignite 2026, Fortinet will discuss how FortiGate VM protects sensitive workloads on Azure Local and how FortiManager delivers FortiGuard Security Services locally.…</p>
   </div>
 </li>
 <li class="card">
@@ -80,22 +96,6 @@ _Updated: November 30, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/973076492/0/fortinet/blogs~Training-Cybersecurity-Students-in-RealWorld-Environments" target="_blank" rel="noopener">Training Cybersecurity Students in Real-World Environments</a></h3>
     <div class="meta">Fortinet Blog · Mon, 16 Nov 2026 16:00:00 +0000</div>
     <p>See how GIBZ Academy is preparing students for cybersecurity careers by combining enterprise technology, hands-on labs, certifications, and industry collaboration.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/972883538/0/fortinet/blogs~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers" target="_blank" rel="noopener">T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers</a></h3>
-    <div class="meta">Fortinet Blog · Thu, 12 Nov 2026 14:00:00 +0000</div>
-    <p>FortiGuard Labs analyzes a campaign that brute-forces Microsoft SQL Server logins and abuses T-SQL to deploy a Monero miner and Gh0st RAT…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/972831824/0/fortinet/blogs~Beyond-the-Kill-Switch-Containing-AI-Agents-at-Machine-Speed" target="_blank" rel="noopener">Beyond the Kill Switch: Containing AI Agents at Machine Speed</a></h3>
-    <div class="meta">Fortinet Blog · Wed, 11 Nov 2026 16:00:00 +0000</div>
-    <p>Fortinet explores how graduated containment, independent enforcement, and human oversight can limit AI agent harm and preserve business continuity.…</p>
   </div>
 </li>
 </ul>
