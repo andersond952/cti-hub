@@ -7,9 +7,17 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 02, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 03, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/975426845/0/fortinet/blogs~Fortinet-Named-a-Challenger-in-the-Gartner-Magic-Quadrant-for-Integrated-Security-Operations-Center-Systems" target="_blank" rel="noopener">Fortinet Named a Challenger in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</a></h3>
+    <div class="meta">Fortinet Blog · Wed, 2 Dec 2026 16:00:00 +0000</div>
+    <p>Fortinet has been named a Challenger in the 2026 Gartner Magic Quadrant for ISOC Systems report. Learn more about the latest AI, analytics, and automation capabilities in FortiAnalyzer.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -69,17 +77,17 @@ _Updated: December 02, 2026 • Sources filter: fortinet, fortiguard • Keyword
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
-    <h3><a href="https://feeds.fortinet.com/~/973288229/0/fortinet/blogs~Issues-Shaping-Cybersecurity-in-Predictions-from-FortiGuard-Labs" target="_blank" rel="noopener">Issues Shaping Cybersecurity in 2027: Predictions from FortiGuard Labs</a></h3>
+    <h3><a href="https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local" target="_blank" rel="noopener">Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local</a></h3>
     <div class="meta">Fortinet Blog · Wed, 18 Nov 2026 14:00:00 +0000</div>
-    <p>Explore FortiGuard Labs 2027 cybersecurity predictions and how AI, trusted access, and criminal services could reshape threats and defensive priorities.…</p>
+    <p>At Microsoft Ignite 2026, Fortinet will discuss how FortiGate VM protects sensitive workloads on Azure Local and how FortiManager delivers FortiGuard Security Services locally.…</p>
   </div>
 </li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
-    <h3><a href="https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local" target="_blank" rel="noopener">Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local</a></h3>
+    <h3><a href="https://feeds.fortinet.com/~/973288229/0/fortinet/blogs~Issues-Shaping-Cybersecurity-in-Predictions-from-FortiGuard-Labs" target="_blank" rel="noopener">Issues Shaping Cybersecurity in 2027: Predictions from FortiGuard Labs</a></h3>
     <div class="meta">Fortinet Blog · Wed, 18 Nov 2026 14:00:00 +0000</div>
-    <p>At Microsoft Ignite 2026, Fortinet will discuss how FortiGate VM protects sensitive workloads on Azure Local and how FortiManager delivers FortiGuard Security Services locally.…</p>
+    <p>Explore FortiGuard Labs 2027 cybersecurity predictions and how AI, trusted access, and criminal services could reshape threats and defensive priorities.…</p>
   </div>
 </li>
 <li class="card">
@@ -88,14 +96,6 @@ _Updated: December 02, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07" target="_blank" rel="noopener">Siemens RUGGEDCOM APE1808</a></h3>
     <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Tue, 17 Nov 26 12:00:00 +0000</div>
     <p>View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the sec...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/973076492/0/fortinet/blogs~Training-Cybersecurity-Students-in-RealWorld-Environments" target="_blank" rel="noopener">Training Cybersecurity Students in Real-World Environments</a></h3>
-    <div class="meta">Fortinet Blog · Mon, 16 Nov 2026 16:00:00 +0000</div>
-    <p>See how GIBZ Academy is preparing students for cybersecurity careers by combining enterprise technology, hands-on labs, certifications, and industry collaboration.…</p>
   </div>
 </li>
 </ul>
