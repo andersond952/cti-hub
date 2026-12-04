@@ -7,9 +7,49 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 03, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 04, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://isc.sans.edu/diaryimages/images/Screenshot%202026-12-04%20at%2012_25_25%E2%80%AFPM.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33576" target="_blank" rel="noopener">Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Fri, 04 Dec 2026 17:26:31 GMT</div>
+    <p>Exposing a Vulnerable Keycloak Server to the Internet, Author: Johannes Ullrich</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/975968114/0/fortinet/blogs~AI-Is-Transforming-the-Cybersecurity-Skills-Gap" target="_blank" rel="noopener">AI Is Transforming the Cybersecurity Skills Gap</a></h3>
+    <div class="meta">Fortinet Blog · Fri, 4 Dec 2026 16:00:00 +0000</div>
+    <p>Explore how AI is transforming the cybersecurity skills gap.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/975958745/0/fortinet/blogs~Sovereignty-You-Control-at-the-Level-You-Need" target="_blank" rel="noopener">Sovereignty You Control, at the Level You Need</a></h3>
+    <div class="meta">Fortinet Blog · Fri, 4 Dec 2026 14:00:00 +0000</div>
+    <p>Explore how Fortinet helps organizations meet sovereignty requirements and addresses board demands with flexible deployment, local data control, and customer-hosted security operations.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/975925493/0/fortinet/blogs~NSAs-Advisory-to-Transition-Immediately-to-PostQuantum-Cryptography-What-You-Need-to-Know" target="_blank" rel="noopener">NSA’s Advisory to Transition Immediately to Post-Quantum Cryptography: What You Need to Know</a></h3>
+    <div class="meta">Fortinet Blog · Thu, 3 Dec 2026 19:00:00 +0000</div>
+    <p>The NSA urges faster action on post-quantum cryptography. Learn how to assess your exposure and pilot an upgrade on your critical connections.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/975775319/0/fortinet/blogs~Fortinet-Named-a-Visionary-in-the-Gartner-Magic-Quadrant-and-Critical-Capabilities-for-Email-Security-Report" target="_blank" rel="noopener">Fortinet Named a Visionary in the 2026 Gartner® Magic Quadrant™ and Critical Capabilities for Email Security Report</a></h3>
+    <div class="meta">Fortinet Blog · Thu, 3 Dec 2026 16:00:00 +0000</div>
+    <p>Fortinet was named a Visionary in the 2026 Gartner Magic Quadrant for Email Security Platforms report. FortiMail extends protection beyond the inbox.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -56,38 +96,6 @@ _Updated: December 03, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/973918199/0/fortinet/blogs~Attackers-Target-Industrial-Refrigeration-and-Cold-Chain-Systems" target="_blank" rel="noopener">Attackers Target Industrial Refrigeration and Cold Chain Systems</a></h3>
     <div class="meta">Fortinet Blog · Tue, 24 Nov 2026 16:00:00 +0000</div>
     <p>Two waves of attacks disrupted refrigeration across Europe. See how attackers manipulated exposed controllers and how operators can secure cold chain systems.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/973907930/0/fortinet/blogs~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers" target="_blank" rel="noopener">Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers</a></h3>
-    <div class="meta">Fortinet Blog · Tue, 24 Nov 2026 14:00:00 +0000</div>
-    <p>FortiGuard Labs identified more than 4,400 malicious holiday-related domains. See how cybercriminals target shoppers and what retailers can do before peak season…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/973853408/0/fortinet/blogs~Fortinet-Named-a-Challenger-in-the-Gartner-Magic-Quadrant-for-SIEM" target="_blank" rel="noopener">Fortinet Named a Challenger in the 2026 Gartner® Magic Quadrant™ for SIEM</a></h3>
-    <div class="meta">Fortinet Blog · Mon, 23 Nov 2026 16:00:00 +0000</div>
-    <p>Fortinet has been named a Challenger in the 2026 Gartner Magic Quadrant for SIEM for the ninth straight year. Explore the latest AI, analytics, and automation capabilities of FortiSIEM.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local" target="_blank" rel="noopener">Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local</a></h3>
-    <div class="meta">Fortinet Blog · Wed, 18 Nov 2026 14:00:00 +0000</div>
-    <p>At Microsoft Ignite 2026, Fortinet will discuss how FortiGate VM protects sensitive workloads on Azure Local and how FortiManager delivers FortiGuard Security Services locally.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/973288229/0/fortinet/blogs~Issues-Shaping-Cybersecurity-in-Predictions-from-FortiGuard-Labs" target="_blank" rel="noopener">Issues Shaping Cybersecurity in 2027: Predictions from FortiGuard Labs</a></h3>
-    <div class="meta">Fortinet Blog · Wed, 18 Nov 2026 14:00:00 +0000</div>
-    <p>Explore FortiGuard Labs 2027 cybersecurity predictions and how AI, trusted access, and criminal services could reshape threats and defensive priorities.…</p>
   </div>
 </li>
 <li class="card">
