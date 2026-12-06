@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Firehose — December 05, 2026
+title: Firehose — December 06, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-05
+# Daily CTI Firehose — 2026-12-06
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
@@ -24,6 +24,22 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs" target="_blank" rel="noopener">Millions of PLCs At Risk From 40 New CODESYS Bugs</a></h3>
     <div class="meta">Dark Reading · Fri, 04 Dec 2026 20:39:25 GMT</div>
     <p>Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn&#x27;t a simple solution.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity" target="_blank" rel="noopener">How Frontier Models Change Everything &amp;amp; Nothing About Cybersecurity</a></h3>
+    <div class="meta">Dark Reading · Fri, 04 Dec 2026 18:59:17 GMT</div>
+    <p>Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation" target="_blank" rel="noopener">A Security Skeptic&#x27;s Guide to Frontier Model Speculation</a></h3>
+    <div class="meta">Dark Reading · Fri, 04 Dec 2026 18:15:04 GMT</div>
+    <p>A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don&#x27;t panic.</p>
   </div>
 </li>
 <li class="card">
@@ -51,11 +67,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call" target="_blank" rel="noopener">November&#x27;s Outages Are a Resilience Wake-up Call</a></h3>
     <div class="meta">Dark Reading · Fri, 04 Dec 2026 16:25:19 GMT</div>
-    <p>A string of November outages at organizations like the FAA and Microsoft revealed how routine changes, not attackers, exposed deep resilience gaps.</p>
+    <p>From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.</p>
   </div>
 </li>
 <li class="card">
@@ -75,11 +91,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor" target="_blank" rel="noopener">Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor</a></h3>
     <div class="meta">Dark Reading · Fri, 04 Dec 2026 14:14:58 GMT</div>
-    <p>US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.</p>
+    <p>US government agencies and major tech companies warn of new weaknesses in widespread encryption standards, though the details remain unclear.</p>
   </div>
 </li>
 <li class="card">
@@ -720,22 +736,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached" target="_blank" rel="noopener">Second Norwegian Energy Company Breached in 2 Days</a></h3>
     <div class="meta">Dark Reading · Thu, 19 Nov 2026 20:14:15 GMT</div>
     <p>No specific link has been drawn between the two incidents, though they certainly sing the same notes.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt63f30aa2e4f7a5b8/6aff560d615b4f7719adda8c/source_code_background-scanrail-GettyImages-832282452.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell" target="_blank" rel="noopener">Critical PHP Flaws Allow Code Execution, but Don&#x27;t Panic &#x27;PHP2Shell&#x27;-Style</a></h3>
-    <div class="meta">Dark Reading · Thu, 19 Nov 2026 19:57:31 GMT</div>
-    <p>November&#x27;s monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7d04c37959ab5304/6aff50a7d42cb182cb40c79e/panic_Kzenon_Alamy_REWORKED_FOR_16_BY_9_FORMAT.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era" target="_blank" rel="noopener">Navigating Vulnerability Hysteria in the AI Era</a></h3>
-    <div class="meta">Dark Reading · Thu, 19 Nov 2026 19:46:44 GMT</div>
-    <p>This installment of the Reporters&#x27; Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning ...</p>
   </div>
 </li>
 <li class="card">
