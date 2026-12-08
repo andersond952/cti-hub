@@ -7,9 +7,25 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 06, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 08, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization" target="_blank" rel="noopener">Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization</a></h3>
+    <div class="meta">Fortinet Blog · Mon, 7 Dec 2026 16:00:00 +0000</div>
+    <p>Explore new Fortinet Unified SASE capabilities for post-quantum protection, GenAI visibility, secure private access, and simpler network management.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly" target="_blank" rel="noopener">Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly</a></h3>
+    <div class="meta">Fortinet Blog · Mon, 7 Dec 2026 14:00:00 +0000</div>
+    <p>Takeaways from the 94th INTERPOL General Assembly on AI-enabled crime, public-private cooperation, and disrupting industrialized cybercrime…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://isc.sans.edu/diaryimages/images/Screenshot%202026-12-04%20at%2012_25_25%E2%80%AFPM.png" alt="preview">
   <div>
@@ -80,22 +96,6 @@ _Updated: December 06, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/975065558/0/fortinet/blogs~CISO-Predictions-and-the-Threat-Horizon" target="_blank" rel="noopener">2027 CISO Predictions and the Threat Horizon</a></h3>
     <div class="meta">Fortinet Blog · Mon, 30 Nov 2026 21:00:00 +0000</div>
     <p>Fortinet’s CISO grades his 2026 predictions and looks ahead to 2027: AI agents as insider risk, machine-speed exploits, quantum urgency and survivability.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/974955752/0/fortinet/blogs~Fortinet-and-AWS-Simplify-Secure-Access-with-FortiSASE-and-Amazon-VPC-SSE-Connect" target="_blank" rel="noopener">Fortinet and AWS Simplify Secure Access with FortiSASE and Amazon VPC SSE Connect</a></h3>
-    <div class="meta">Fortinet Blog · Mon, 30 Nov 2026 14:00:00 +0000</div>
-    <p>FortiSASE integrates with Amazon VPC SSE connect to simplify secure access to private applications across AWS, hybrid, and multi-cloud environments.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/973918199/0/fortinet/blogs~Attackers-Target-Industrial-Refrigeration-and-Cold-Chain-Systems" target="_blank" rel="noopener">Attackers Target Industrial Refrigeration and Cold Chain Systems</a></h3>
-    <div class="meta">Fortinet Blog · Tue, 24 Nov 2026 16:00:00 +0000</div>
-    <p>Two waves of attacks disrupted refrigeration across Europe. See how attackers manipulated exposed controllers and how operators can secure cold chain systems.…</p>
   </div>
 </li>
 <li class="card">
