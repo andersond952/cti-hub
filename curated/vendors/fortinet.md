@@ -13,6 +13,22 @@ _Updated: December 08, 2026 • Sources filter: fortinet, fortiguard • Keyword
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
+    <h3><a href="https://feeds.fortinet.com/~/976213850/0/fortinet/blogs~Cybersecurity-Requires-New-Skills-Certifications-Help-Close-the-Gap" target="_blank" rel="noopener">Cybersecurity Requires New Skills, Certifications Help Close the Gap</a></h3>
+    <div class="meta">Fortinet Blog · Tue, 8 Dec 2026 16:00:00 +0000</div>
+    <p>Move from identifying the changing skills gap to how organizations can build and validate the skills they need.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/976198856/0/fortinet/blogs~Your-First-Days-of-PostQuantum-Cryptography-Readiness" target="_blank" rel="noopener">Your First 90 Days of Post-Quantum Cryptography Readiness</a></h3>
+    <div class="meta">Fortinet Blog · Tue, 8 Dec 2026 14:00:00 +0000</div>
+    <p>Learn how Fortinet helps organizations prepare for post-quantum cryptography through discovery, risk reporting, hybrid protection, and migration planning.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
     <h3><a href="https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization" target="_blank" rel="noopener">Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization</a></h3>
     <div class="meta">Fortinet Blog · Mon, 7 Dec 2026 16:00:00 +0000</div>
     <p>Explore new Fortinet Unified SASE capabilities for post-quantum protection, GenAI visibility, secure private access, and simpler network management.…</p>
@@ -80,30 +96,6 @@ _Updated: December 08, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/975275897/0/fortinet/blogs~Fortinet-to-Join-INTERPOL-General-Assembly-to-Advance-Cybercrime-Disruption" target="_blank" rel="noopener">Fortinet to Join INTERPOL General Assembly to Advance Cybercrime Disruption</a></h3>
     <div class="meta">Fortinet Blog · Tue, 1 Dec 2026 14:00:00 +0000</div>
     <p>Fortinet joins the 94th INTERPOL General Assembly to advance public-private collaboration against industrialized cybercrime and AI-enabled threats.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/975230558/0/fortinet/blogs~RealTime-AI-Security-Reasoning-How-Fortinet-Plans-to-Leverage-NVIDIA-Groq-LPX-Across-Inline-Enforcement-and-SecOps" target="_blank" rel="noopener">Real-Time AI Security Reasoning: How Fortinet Plans to Leverage NVIDIA Groq 3 LPX Across Inline Enforcement and SecOps</a></h3>
-    <div class="meta">Fortinet Blog · Tue, 1 Dec 2026 10:00:00 +0000</div>
-    <p>Fortinet and NVIDIA design low-latency AI security for live network traffic, AI agent workflows, and SOC telemetry.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/975065558/0/fortinet/blogs~CISO-Predictions-and-the-Threat-Horizon" target="_blank" rel="noopener">2027 CISO Predictions and the Threat Horizon</a></h3>
-    <div class="meta">Fortinet Blog · Mon, 30 Nov 2026 21:00:00 +0000</div>
-    <p>Fortinet’s CISO grades his 2026 predictions and looks ahead to 2027: AI agents as insider risk, machine-speed exploits, quantum urgency and survivability.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07" target="_blank" rel="noopener">Siemens RUGGEDCOM APE1808</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Tue, 17 Nov 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the sec...</p>
   </div>
 </li>
 </ul>
