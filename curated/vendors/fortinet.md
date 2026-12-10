@@ -7,9 +7,17 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 08, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 10, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/976385081/0/fortinet/blogs~Beyond-Traditional-Attack-Tools-Investigating-the-Network-Behavior-of-AIDriven-Attacks" target="_blank" rel="noopener">Beyond Traditional Attack Tools: Investigating the Network Behavior of AI-Driven Attacks</a></h3>
+    <div class="meta">Fortinet Blog · Wed, 9 Dec 2026 16:00:00 +0000</div>
+    <p>Fortinet lab tests show how AI agents generate attack tools and adapt their tactics—and how FortiNDR detects the network behaviors behind these attacks.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -88,14 +96,6 @@ _Updated: December 08, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/975426845/0/fortinet/blogs~Fortinet-Named-a-Challenger-in-the-Gartner-Magic-Quadrant-for-Integrated-Security-Operations-Center-Systems" target="_blank" rel="noopener">Fortinet Named a Challenger in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</a></h3>
     <div class="meta">Fortinet Blog · Wed, 2 Dec 2026 16:00:00 +0000</div>
     <p>Fortinet has been named a Challenger in the 2026 Gartner Magic Quadrant for ISOC Systems report. Learn more about the latest AI, analytics, and automation capabilities in FortiAnalyzer.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/975275897/0/fortinet/blogs~Fortinet-to-Join-INTERPOL-General-Assembly-to-Advance-Cybercrime-Disruption" target="_blank" rel="noopener">Fortinet to Join INTERPOL General Assembly to Advance Cybercrime Disruption</a></h3>
-    <div class="meta">Fortinet Blog · Tue, 1 Dec 2026 14:00:00 +0000</div>
-    <p>Fortinet joins the 94th INTERPOL General Assembly to advance public-private collaboration against industrialized cybercrime and AI-enabled threats.…</p>
   </div>
 </li>
 </ul>
