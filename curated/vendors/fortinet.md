@@ -7,9 +7,33 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 10, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 11, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/976513001/0/fortinet/blogs~Keep-FortiGate-Protection-Current-with-FortiGuard-Services" target="_blank" rel="noopener">Keep FortiGate Protection Current with FortiGuard Services</a></h3>
+    <div class="meta">Fortinet Blog · Thu, 10 Dec 2026 16:00:00 +0000</div>
+    <p>Learn how FortiGuard Security Services keep FortiGate protection current and what’s included in the NGFW Service Bundle, formerly Unified Threat Protection.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT" target="_blank" rel="noopener">Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT</a></h3>
+    <div class="meta">Fortinet Blog · Thu, 10 Dec 2026 14:00:00 +0000</div>
+    <p>FortiGuard Labs analyzes a phishing campaign that uses fake customer complaints to deliver Nvalt, a Python-based RMM tool, and the PureHVNC remote access trojan…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Four Known Exploited Vulnerabilities to Catalog</a></h3>
+    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 10 Dec 26 12:00:00 +0000</div>
+    <p>CISA has added four new vulnerabilities to its KEV Catalog, based on evidence of active exploitation.</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -51,14 +75,6 @@ _Updated: December 10, 2026 • Sources filter: fortinet, fortiguard • Keyword
   </div>
 </li>
 <li class="card">
-  <img src="https://isc.sans.edu/diaryimages/images/Screenshot%202026-12-04%20at%2012_25_25%E2%80%AFPM.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33576" target="_blank" rel="noopener">Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Fri, 04 Dec 2026 17:26:31 GMT</div>
-    <p>Exposing a Vulnerable Keycloak Server to the Internet, Author: Johannes Ullrich</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
     <h3><a href="https://feeds.fortinet.com/~/975968114/0/fortinet/blogs~AI-Is-Transforming-the-Cybersecurity-Skills-Gap" target="_blank" rel="noopener">AI Is Transforming the Cybersecurity Skills Gap</a></h3>
@@ -80,22 +96,6 @@ _Updated: December 10, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/975925493/0/fortinet/blogs~NSAs-Advisory-to-Transition-Immediately-to-PostQuantum-Cryptography-What-You-Need-to-Know" target="_blank" rel="noopener">NSA’s Advisory to Transition Immediately to Post-Quantum Cryptography: What You Need to Know</a></h3>
     <div class="meta">Fortinet Blog · Thu, 3 Dec 2026 19:00:00 +0000</div>
     <p>The NSA urges faster action on post-quantum cryptography. Learn how to assess your exposure and pilot an upgrade on your critical connections.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/975775319/0/fortinet/blogs~Fortinet-Named-a-Visionary-in-the-Gartner-Magic-Quadrant-and-Critical-Capabilities-for-Email-Security-Report" target="_blank" rel="noopener">Fortinet Named a Visionary in the 2026 Gartner® Magic Quadrant™ and Critical Capabilities for Email Security Report</a></h3>
-    <div class="meta">Fortinet Blog · Thu, 3 Dec 2026 16:00:00 +0000</div>
-    <p>Fortinet was named a Visionary in the 2026 Gartner Magic Quadrant for Email Security Platforms report. FortiMail extends protection beyond the inbox.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/975426845/0/fortinet/blogs~Fortinet-Named-a-Challenger-in-the-Gartner-Magic-Quadrant-for-Integrated-Security-Operations-Center-Systems" target="_blank" rel="noopener">Fortinet Named a Challenger in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems</a></h3>
-    <div class="meta">Fortinet Blog · Wed, 2 Dec 2026 16:00:00 +0000</div>
-    <p>Fortinet has been named a Challenger in the 2026 Gartner Magic Quadrant for ISOC Systems report. Learn more about the latest AI, analytics, and automation capabilities in FortiAnalyzer.…</p>
   </div>
 </li>
 </ul>
