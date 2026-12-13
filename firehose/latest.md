@@ -1,15 +1,23 @@
 ---
 layout: default
-title: Firehose — December 12, 2026
+title: Firehose — December 13, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-12
+# Daily CTI Firehose — 2026-12-13
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Vulnerabilities-exploitation.jpg" alt="preview">
+  <div>
+    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/" target="_blank" rel="noopener">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a></h3>
+    <div class="meta">Microsoft Security Blog · Sat, 12 Dec 2026 03:20:24 +0000</div>
+    <p>Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive f...</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_AI-agents.jpg" alt="preview">
   <div>
@@ -55,7 +63,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33616" target="_blank" rel="noopener">NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon &quot;Green&quot;, (Fri, Dec 11th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Fri, 11 Dec 2026 18:57:58 GMT</div>
-    <p>SANS Internet Storm Center - A global cooperative cyber threat / internet security monitor and alert system. Featuring daily handler diaries with summarizing and analyzing new threats to networks and internet security events.</p>
+    <p>NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon &quot;Green&quot;, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
@@ -75,7 +83,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist" target="_blank" rel="noopener">GitHub Tightens Security For Development Workflows, But Threats Persist</a></h3>
     <div class="meta">Dark Reading · Fri, 11 Dec 2026 18:24:17 GMT</div>
@@ -99,7 +107,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-spycloud/1.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-spycloud/5.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/" target="_blank" rel="noopener">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a></h3>
     <div class="meta">Krebs on Security · Fri, 11 Dec 2026 13:07:34 +0000</div>
@@ -107,11 +115,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
+  <img src="https://isc.sans.edu/diaryimages/images/Dec_2026_1_1.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33604" target="_blank" rel="noopener">The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Fri, 11 Dec 2026 12:37:07 GMT</div>
-    <p>SANS Internet Storm Center - A global cooperative cyber threat / internet security monitor and alert system. Featuring daily handler diaries with summarizing and analyzing new threats to networks and internet security events.</p>
+    <p>Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entr...</p>
   </div>
 </li>
 <li class="card">
@@ -119,7 +127,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33608" target="_blank" rel="noopener">A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Fri, 11 Dec 2026 12:00:14 GMT</div>
-    <p>SANS Internet Storm Center - A global cooperative cyber threat / internet security monitor and alert system. Featuring daily handler diaries with summarizing and analyzing new threats to networks and internet security events.</p>
+    <p>A Hat Tip to Dr. Johannes Ullrich, Author: Yee Ching Tok</p>
   </div>
 </li>
 <li class="card">
@@ -131,19 +139,19 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33606" target="_blank" rel="noopener">ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Fri, 11 Dec 2026 02:00:03 GMT</div>
-    <p>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</p>
+    <p>ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33602" target="_blank" rel="noopener">NemesiIIS Malware Upload, (Thu, Dec 10th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Fri, 11 Dec 2026 00:04:25 GMT</div>
-    <p>Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#x27;s earlier diary . The request originated from 143.246.211.95, an IP address associated with a data ce...</p>
+    <p>NemesiIIS Malware Upload, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
@@ -175,7 +183,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33600" target="_blank" rel="noopener">NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Thu, 10 Dec 2026 20:25:34 GMT</div>
-    <p>SANS Internet Storm Center - A global cooperative cyber threat / internet security monitor and alert system. Featuring daily handler diaries with summarizing and analyzing new threats to networks and internet security events.</p>
+    <p>NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
@@ -267,11 +275,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses" target="_blank" rel="noopener">Glucose Monitor Bugs Could Open Door to Fatal Overdoses</a></h3>
     <div class="meta">Dark Reading · Thu, 10 Dec 2026 11:20:00 GMT</div>
-    <p>Diabetes monitors can be hacked, but certain Chinese IoT vendors aren&#x27;t rushing to fix them. This poses a real, if not likely, risk to diabetes patients.</p>
+    <p>Diabetes monitors can be hacked, but certain Chinese IoT vendors aren&#x27;t rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.</p>
   </div>
 </li>
 <li class="card">
@@ -279,7 +287,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33598" target="_blank" rel="noopener">ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Thu, 10 Dec 2026 10:35:11 GMT</div>
-    <p>SANS Internet Storm Center - A global cooperative cyber threat / internet security monitor and alert system. Featuring daily handler diaries with summarizing and analyzing new threats to networks and internet security events.</p>
+    <p>ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
@@ -303,15 +311,15 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33592" target="_blank" rel="noopener">NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Wed, 09 Dec 2026 18:20:17 GMT</div>
-    <p>EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW . While we have been flooded with various security vulnerabilities in last few weeks (or is it months?), there was one vulner...</p>
+    <p>NemesIIS - patch your Microsoft IIS servers immediately, Author: Bojan Zdrnja</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
+  <img src="https://isc.sans.edu/diaryimages/images/roads.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33594" target="_blank" rel="noopener">Threat Hunting With Cloudflare&#x27;s GraphQL Analytics API, (Wed, Dec 9th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Wed, 09 Dec 2026 18:12:08 GMT</div>
-    <p>SANS Internet Storm Center - A global cooperative cyber threat / internet security monitor and alert system. Featuring daily handler diaries with summarizing and analyzing new threats to networks and internet security events.</p>
+    <p>Threat Hunting With Cloudflare&#x27;s GraphQL Analytics API, Author: Manuel Humberto Santander Pelaez</p>
   </div>
 </li>
 <li class="card">
@@ -339,11 +347,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33590" target="_blank" rel="noopener">ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Wed, 09 Dec 2026 02:00:02 GMT</div>
-    <p>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</p>
+    <p>ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
@@ -355,7 +363,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-spycloud/1.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-flashpoint/5.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a></h3>
     <div class="meta">Krebs on Security · Wed, 09 Dec 2026 00:42:14 +0000</div>
@@ -395,11 +403,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast" target="_blank" rel="noopener">Ready, Set, Remediate! Lessons From the Outlook Outage &amp;amp; Beyond</a></h3>
     <div class="meta">Dark Reading · Tue, 08 Dec 2026 18:37:33 GMT</div>
-    <p>Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.</p>
+    <p>Cybersecurity professionals weigh in on their experiences throughout &quot;Black October&quot; and beyond, and how SOC teams can keep up.</p>
   </div>
 </li>
 <li class="card">
@@ -856,14 +864,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers" target="_blank" rel="noopener">Cyprus Becomes Espionage Target for Iranian Hackers</a></h3>
     <div class="meta">Dark Reading · Thu, 26 Nov 2026 08:00:00 GMT</div>
     <p>A previously undocumented Iranian threat group called &quot;Volant Manticore&quot; is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/ARTEX-AI-agent-architecture.webp" alt="preview">
-  <div>
-    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" target="_blank" rel="noopener">What defenders need to know about ARTEX, the agentic AI framework threat actors abuse</a></h3>
-    <div class="meta">Microsoft Security Blog · Wed, 25 Nov 2026 18:09:06 +0000</div>
-    <p>In this article ARTEX: Publicly available AI-powered offensive security framework AI agent architecture Capabilities Identifying ARTEX network activity Identifying ARTEX system activity Mitigation and protection guidance Microsoft Defend...</p>
   </div>
 </li>
 <li class="card">
