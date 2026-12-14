@@ -1,15 +1,23 @@
 ---
 layout: default
-title: Firehose — December 13, 2026
+title: Firehose — December 14, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-13
+# Daily CTI Firehose — 2026-12-14
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33618" target="_blank" rel="noopener">ArtexPot: Defensive Deception, (Sun, Dec 13th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Sun, 13 Dec 2026 15:02:32 GMT</div>
+    <p>ArtexPot: Defensive Deception, Author: Tony Carothers</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Vulnerabilities-exploitation.jpg" alt="preview">
   <div>
@@ -83,11 +91,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist" target="_blank" rel="noopener">GitHub Tightens Security For Development Workflows, But Threats Persist</a></h3>
     <div class="meta">Dark Reading · Fri, 11 Dec 2026 18:24:17 GMT</div>
-    <p>Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.</p>
+    <p>GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.</p>
   </div>
 </li>
 <li class="card">
@@ -107,7 +115,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-spycloud/5.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-flashpoint/5.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/" target="_blank" rel="noopener">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a></h3>
     <div class="meta">Krebs on Security · Fri, 11 Dec 2026 13:07:34 +0000</div>
@@ -119,7 +127,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33604" target="_blank" rel="noopener">The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Fri, 11 Dec 2026 12:37:07 GMT</div>
-    <p>Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entr...</p>
+    <p>The Best Gift You Can Give This Holiday Season: A Secure Network, Author: Yee Ching Tok</p>
   </div>
 </li>
 <li class="card">
@@ -347,14 +355,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33590" target="_blank" rel="noopener">ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Wed, 09 Dec 2026 02:00:02 GMT</div>
-    <p>ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, Author: Johannes Ullrich</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches" target="_blank" rel="noopener">South Korea, Singapore, Hong Kong Scramble Following Financial Breaches</a></h3>
@@ -363,7 +363,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-flashpoint/5.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-spycloud/5.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a></h3>
     <div class="meta">Krebs on Security · Wed, 09 Dec 2026 00:42:14 +0000</div>
@@ -403,11 +403,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast" target="_blank" rel="noopener">Ready, Set, Remediate! Lessons From the Outlook Outage &amp;amp; Beyond</a></h3>
     <div class="meta">Dark Reading · Tue, 08 Dec 2026 18:37:33 GMT</div>
-    <p>Cybersecurity professionals weigh in on their experiences throughout &quot;Black October&quot; and beyond, and how SOC teams can keep up.</p>
+    <p>Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.</p>
   </div>
 </li>
 <li class="card">
@@ -551,7 +551,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   <div>
     <h3><a href="https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation" target="_blank" rel="noopener">A Security Skeptic&#x27;s Guide to Frontier Model Speculation</a></h3>
     <div class="meta">Dark Reading · Fri, 04 Dec 2026 18:15:04 GMT</div>
-    <p>A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don&#x27;t panic.</p>
+    <p>A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don&#x27;t panic.</p>
   </div>
 </li>
 <li class="card">
@@ -725,9 +725,9 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 <li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1f03b9fd05f9d1e5/6b0f20f4b1f718a405f0bd5c/honey_pot-da-kuk-GettyImages-1144653107.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
-    <h3><a href="https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool" target="_blank" rel="noopener">ArtexPot Looks to Turn Tables on AI Pen Testing Tool</a></h3>
+    <h3><a href="https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool" target="_blank" rel="noopener">ArtexPot Looks to Turn Tables on AI Pen-Testing Tool</a></h3>
     <div class="meta">Dark Reading · Tue, 01 Dec 2026 21:09:18 GMT</div>
-    <p>Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.</p>
+    <p>Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.</p>
   </div>
 </li>
 <li class="card">
