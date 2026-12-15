@@ -7,9 +7,25 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 14, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 15, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/05/MS_Actional-Insights_Links.jpg" alt="preview">
+  <div>
+    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" target="_blank" rel="noopener">Agentic offensive framework used in software supply chain attack affecting hundreds</a></h3>
+    <div class="meta">Microsoft Security Blog · Mon, 14 Dec 2026 18:45:07 +0000</div>
+    <p>Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with M...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/976803398/0/fortinet/blogs~Strengthening-ThreatInformed-Defense-with-MITRE-ATTCK-and-ATLAS" target="_blank" rel="noopener">Strengthening Threat-Informed Defense with MITRE ATT&amp;CK and ATLAS</a></h3>
+    <div class="meta">Fortinet Blog · Mon, 14 Dec 2026 16:00:00 +0000</div>
+    <p>Learn how MITRE ATT&amp;CK and ATLAS help security teams map adversary behavior, close detection gaps, and strengthen defenses across enterprise and AI systems.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -88,14 +104,6 @@ _Updated: December 14, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/975958745/0/fortinet/blogs~Sovereignty-You-Control-at-the-Level-You-Need" target="_blank" rel="noopener">Sovereignty You Control, at the Level You Need</a></h3>
     <div class="meta">Fortinet Blog · Fri, 4 Dec 2026 14:00:00 +0000</div>
     <p>Explore how Fortinet helps organizations meet sovereignty requirements and addresses board demands with flexible deployment, local data control, and customer-hosted security operations.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/975925493/0/fortinet/blogs~NSAs-Advisory-to-Transition-Immediately-to-PostQuantum-Cryptography-What-You-Need-to-Know" target="_blank" rel="noopener">NSA’s Advisory to Transition Immediately to Post-Quantum Cryptography: What You Need to Know</a></h3>
-    <div class="meta">Fortinet Blog · Thu, 3 Dec 2026 19:00:00 +0000</div>
-    <p>The NSA urges faster action on post-quantum cryptography. Learn how to assess your exposure and pilot an upgrade on your critical connections.…</p>
   </div>
 </li>
 </ul>
