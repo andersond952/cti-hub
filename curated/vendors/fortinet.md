@@ -7,9 +7,17 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 15, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 16, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/976880576/0/fortinet/blogs~From-Online-Persona-to-Real-Person-Inside-a-Live-Cybercrime-Atlas-Investigation" target="_blank" rel="noopener">From Online Persona to Real Person: Inside a Live Cybercrime Atlas Investigation</a></h3>
+    <div class="meta">Fortinet Blog · Tue, 15 Dec 2026 14:00:00 +0000</div>
+    <p>Jethro Cornelissen explains how Cybercrime Atlas investigators turn open-source intelligence into actionable leads for law enforcement.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/05/MS_Actional-Insights_Links.jpg" alt="preview">
   <div>
@@ -40,14 +48,6 @@ _Updated: December 15, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT" target="_blank" rel="noopener">Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT</a></h3>
     <div class="meta">Fortinet Blog · Thu, 10 Dec 2026 14:00:00 +0000</div>
     <p>FortiGuard Labs analyzes a phishing campaign that uses fake customer complaints to deliver Nvalt, a Python-based RMM tool, and the PureHVNC remote access trojan…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Four Known Exploited Vulnerabilities to Catalog</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 10 Dec 26 12:00:00 +0000</div>
-    <p>CISA has added four new vulnerabilities to its KEV Catalog, based on evidence of active exploitation.</p>
   </div>
 </li>
 <li class="card">
@@ -96,14 +96,6 @@ _Updated: December 15, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/975968114/0/fortinet/blogs~AI-Is-Transforming-the-Cybersecurity-Skills-Gap" target="_blank" rel="noopener">AI Is Transforming the Cybersecurity Skills Gap</a></h3>
     <div class="meta">Fortinet Blog · Fri, 4 Dec 2026 16:00:00 +0000</div>
     <p>Explore how AI is transforming the cybersecurity skills gap.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/975958745/0/fortinet/blogs~Sovereignty-You-Control-at-the-Level-You-Need" target="_blank" rel="noopener">Sovereignty You Control, at the Level You Need</a></h3>
-    <div class="meta">Fortinet Blog · Fri, 4 Dec 2026 14:00:00 +0000</div>
-    <p>Explore how Fortinet helps organizations meet sovereignty requirements and addresses board demands with flexible deployment, local data control, and customer-hosted security operations.…</p>
   </div>
 </li>
 </ul>
