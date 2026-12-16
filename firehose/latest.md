@@ -11,6 +11,70 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 
 <ul class="cards">
 <li class="card">
+  <img src="https://cms.therecord.media/uploads/raul_torrez_a2c11816fb.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models" target="_blank" rel="noopener">States sue AI giants to halt development of new models</a></h3>
+    <div class="meta">Recorded Future (Blog) · Wed, 16 Dec 2026 18:54:00 GMT</div>
+    <p>The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives a...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/omaha_0898fa037e.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/omaha-and-county-offices-closed-cyberattack" target="_blank" rel="noopener">City of Omaha and surrounding county government offices closed after cyberattack</a></h3>
+    <div class="meta">Recorded Future (Blog) · Wed, 16 Dec 2026 17:24:00 GMT</div>
+    <p>On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover" target="_blank" rel="noopener">&#x27;Operation Fake Badge&#x27; Targets Israelis for Remote System Takeover</a></h3>
+    <div class="meta">Dark Reading · Wed, 16 Dec 2026 15:48:55 GMT</div>
+    <p>The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33632" target="_blank" rel="noopener">Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Wed, 16 Dec 2026 15:38:20 GMT</div>
+    <p>Thank You, Johannes: Twenty-Five Years of ISC Diaries, Author:</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt88a6b3a94b3c40f4/6b22d0f105416f2bf214ad0f/private-1647769_1920_pixabay_RESIZED.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help" target="_blank" rel="noopener">Privacy Is Hard. NIST Updates Framework to Make It Easier</a></h3>
+    <div class="meta">Dark Reading · Wed, 16 Dec 2026 14:46:24 GMT</div>
+    <p>Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Andrej_Babis_396a7ed121.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/czech-republic-cyberattack-babis" target="_blank" rel="noopener">Czech PM blames years of security failures for Interior Ministry cyberattack</a></h3>
+    <div class="meta">Recorded Future (Blog) · Wed, 16 Dec 2026 14:45:00 GMT</div>
+    <p>Czech Prime Minister Andrej Babiš said a cyberattack last week on the country&#x27;s Interior Ministry was a “systemic failure” that could have inflicted major damage.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Dumfries_and_Galloway_Royal_Infirmary_6f6ddbfb97.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/nhs-cyberattack-scotland-ransomware" target="_blank" rel="noopener">Scottish health board warned twice before hackers stole two decades of patient data</a></h3>
+    <div class="meta">Recorded Future (Blog) · Wed, 16 Dec 2026 13:30:00 GMT</div>
+    <p>Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test result...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/microsoft_sign_pexels_altabena_efbc5ae4db.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/nemesiis-autohunt" target="_blank" rel="noopener">Microsoft confirms self-spreading worm is exploiting NemesIIS flaw</a></h3>
+    <div class="meta">Recorded Future (Blog) · Wed, 16 Dec 2026 11:02:00 GMT</div>
+    <p>Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.</p>
+  </div>
+</li>
+<li class="card">
   <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33630" target="_blank" rel="noopener">ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)</a></h3>
@@ -24,6 +88,14 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank" rel="noopener">AI Attack Tools are Making Margin Calls on Tech Debt</a></h3>
     <div class="meta">Krebs on Security · Wed, 16 Dec 2026 03:00:29 +0000</div>
     <p>The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platfor...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses" target="_blank" rel="noopener">LG Probe Puts South Korea&#x27;s Industrial Cyber Defenses Under Scrutiny</a></h3>
+    <div class="meta">Dark Reading · Wed, 16 Dec 2026 01:00:00 GMT</div>
+    <p>Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.</p>
   </div>
 </li>
 <li class="card">
@@ -43,6 +115,14 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots" target="_blank" rel="noopener">IBM Resets PQC Timeline, Moves Trust Roots Up</a></h3>
+    <div class="meta">Dark Reading · Tue, 15 Dec 2026 22:23:42 GMT</div>
+    <p>Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.</p>
+  </div>
+</li>
+<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta302aa0121ddb5f8/6b21a05ac7db181465d44a01/agenticai_Digineer_Station_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain" target="_blank" rel="noopener">Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain</a></h3>
@@ -59,27 +139,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/wu_huagang_3a1103ea77.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services" target="_blank" rel="noopener">Chinese national charged for providing internet services to Myanmar scam compounds</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 15 Dec 2026 19:31:00 GMT</div>
-    <p>U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/KuppingerCole-2.jpg" alt="preview">
   <div>
     <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/" target="_blank" rel="noopener">Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</a></h3>
     <div class="meta">Microsoft Security Blog · Tue, 15 Dec 2026 19:15:00 +0000</div>
     <p>Microsoft is named a Leader in the KuppingerCole Analysts Leadership Compass for AI-SPM 2026 . Explore AI security posture management across agents, data, and identities.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/metlife_building_vinny_weisman_unsplash_3269c3c21a.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals" target="_blank" rel="noopener">MetLife confirms cyberattack that exposed data on employee benefits portals</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 15 Dec 2026 18:26:00 GMT</div>
-    <p>The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”</p>
   </div>
 </li>
 <li class="card">
@@ -91,35 +155,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/mri_radiology_curated_lifestyle_unsplash_242cf2a055.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/radnet-radiology-company-reports-cyberattacks" target="_blank" rel="noopener">Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 15 Dec 2026 16:11:00 GMT</div>
-    <p>A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/sbu_scam_center_crackdown_2026_61958573d9.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/ukraine-sbu-operation-against-scam-centers" target="_blank" rel="noopener">Ukraine busts call center networks that used deepfakes, dating scams to steal money</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 15 Dec 2026 14:05:00 GMT</div>
-    <p>Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://isc.sans.edu/diaryimages/images/applepatchesdec2026.png" alt="preview">
   <div>
     <h3><a href="https://isc.sans.edu/diary/rss/33626" target="_blank" rel="noopener">Apple Patches December 2026, (Tue, Dec 15th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Tue, 15 Dec 2026 13:33:19 GMT</div>
     <p>Apple Patches December 2026, Author: Johannes Ullrich</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses" target="_blank" rel="noopener">LG Probe Puts South Korea&#x27;s Industrial Cyber Defenses Under Scrutiny</a></h3>
-    <div class="meta">Dark Reading · Tue, 15 Dec 2026 13:00:00 GMT</div>
-    <p>Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.</p>
   </div>
 </li>
 <li class="card">
@@ -307,14 +347,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/Kazu_seizure_761fe741f0.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/ransomware-kazu-morocco-arrest" target="_blank" rel="noopener">Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 14 Dec 2026 20:00:00 GMT</div>
-    <p>An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/05/MS_Actional-Insights_Links.jpg" alt="preview">
   <div>
     <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" target="_blank" rel="noopener">Agentic offensive framework used in software supply chain attack affecting hundreds</a></h3>
@@ -419,7 +451,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-spycloud/1.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-spycloud/5.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/" target="_blank" rel="noopener">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a></h3>
     <div class="meta">Krebs on Security · Fri, 11 Dec 2026 13:07:34 +0000</div>
@@ -432,14 +464,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://isc.sans.edu/diary/rss/33604" target="_blank" rel="noopener">The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)</a></h3>
     <div class="meta">SANS Internet Storm Center · Fri, 11 Dec 2026 12:37:07 GMT</div>
     <p>The Best Gift You Can Give This Holiday Season: A Secure Network, Author: Yee Ching Tok</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33608" target="_blank" rel="noopener">A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Fri, 11 Dec 2026 12:00:14 GMT</div>
-    <p>A Hat Tip to Dr. Johannes Ullrich, Author: Yee Ching Tok</p>
   </div>
 </li>
 <li class="card">
@@ -467,11 +491,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwNDI0LTlFZUJDQw?revision=5" alt="preview">
+  <img src="https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwNDI0LUFiTlMxVg?image-dimensions=999x560&amp;revision=5" alt="preview">
   <div>
     <h3><a href="https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424" target="_blank" rel="noopener">From first alert to verified outcome: How to operationalize Microsoft Perception</a></h3>
-    <div class="meta">TECHCOMMUNITY.MICROSOFT.COM · Thu, 10 Dec 2026 20:37:18 +0000</div>
-    <p>Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats...</p>
+    <div class="meta">Microsoft Security Blog · Thu, 10 Dec 2026 20:37:18 +0000</div>
+    <p>Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control. In a matter of weeks, ARTEX we...</p>
   </div>
 </li>
 <li class="card">
@@ -856,30 +880,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks" target="_blank" rel="noopener">Canada Spots AI Threats to Government Networks</a></h3>
     <div class="meta">Dark Reading · Tue, 01 Dec 2026 21:33:10 GMT</div>
     <p>Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1f03b9fd05f9d1e5/6b0f20f4b1f718a405f0bd5c/honey_pot-da-kuk-GettyImages-1144653107.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool" target="_blank" rel="noopener">ArtexPot Looks to Turn Tables on AI Pen-Testing Tool</a></h3>
-    <div class="meta">Dark Reading · Tue, 01 Dec 2026 21:09:18 GMT</div>
-    <p>Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte29bce22d81d4bda/6b0ed5643e773292e5ce84b3/Water(1800)_roibu_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems" target="_blank" rel="noopener">Pro-Iran Adversary Builds Attack Platform to Target US Water Systems</a></h3>
-    <div class="meta">Dark Reading · Tue, 01 Dec 2026 15:42:30 GMT</div>
-    <p>CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt634b295db59f5c55/6ae0fd3853ec236cfd97d242/Email_flood-juststock-GettyImages-2156140935.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents" target="_blank" rel="noopener">Proofpoint&#x27;s Varonis Bet Hinges on Taming AI Agents</a></h3>
-    <div class="meta">Dark Reading · Mon, 30 Nov 2026 23:02:20 GMT</div>
-    <p>The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &quot;intent-based&quot; approach faces a tough test.</p>
   </div>
 </li>
 <li class="card">
