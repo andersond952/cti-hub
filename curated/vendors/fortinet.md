@@ -13,6 +13,14 @@ _Updated: December 16, 2026 • Sources filter: fortinet, fortiguard • Keyword
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
+    <h3><a href="https://feeds.fortinet.com/~/977244665/0/fortinet/blogs~FortiHSM-Building-the-Hardware-Root-of-Trust-for-the-PostQuantum-Era" target="_blank" rel="noopener">FortiHSM: Building the Hardware Root of Trust for the Post-Quantum Era</a></h3>
+    <div class="meta">Fortinet Blog · Wed, 16 Dec 2026 16:00:00 +0000</div>
+    <p>FortiHSM protects cryptographic keys with dedicated hardware security and supports the transition to post-quantum cryptography across enterprise environments.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
     <h3><a href="https://feeds.fortinet.com/~/976880576/0/fortinet/blogs~From-Online-Persona-to-Real-Person-Inside-a-Live-Cybercrime-Atlas-Investigation" target="_blank" rel="noopener">From Online Persona to Real Person: Inside a Live Cybercrime Atlas Investigation</a></h3>
     <div class="meta">Fortinet Blog · Tue, 15 Dec 2026 14:00:00 +0000</div>
     <p>Jethro Cornelissen explains how Cybercrime Atlas investigators turn open-source intelligence into actionable leads for law enforcement.…</p>
@@ -88,14 +96,6 @@ _Updated: December 16, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly" target="_blank" rel="noopener">Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly</a></h3>
     <div class="meta">Fortinet Blog · Mon, 7 Dec 2026 14:00:00 +0000</div>
     <p>Takeaways from the 94th INTERPOL General Assembly on AI-enabled crime, public-private cooperation, and disrupting industrialized cybercrime…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/975968114/0/fortinet/blogs~AI-Is-Transforming-the-Cybersecurity-Skills-Gap" target="_blank" rel="noopener">AI Is Transforming the Cybersecurity Skills Gap</a></h3>
-    <div class="meta">Fortinet Blog · Fri, 4 Dec 2026 16:00:00 +0000</div>
-    <p>Explore how AI is transforming the cybersecurity skills gap.…</p>
   </div>
 </li>
 </ul>
