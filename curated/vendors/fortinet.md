@@ -7,15 +7,31 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 16, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 17, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign" target="_blank" rel="noopener">From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign</a></h3>
+    <div class="meta">Fortinet Blog · Thu, 17 Dec 2026 14:00:00 +0000</div>
+    <p>FortiGuard Labs analyzes a campaign exploiting Tenda routers and DCN gateways to deploy VShell and m12-agent backdoors to gain file access, remote execution, and screen capture…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
     <h3><a href="https://feeds.fortinet.com/~/977244665/0/fortinet/blogs~FortiHSM-Building-the-Hardware-Root-of-Trust-for-the-PostQuantum-Era" target="_blank" rel="noopener">FortiHSM: Building the Hardware Root of Trust for the Post-Quantum Era</a></h3>
     <div class="meta">Fortinet Blog · Wed, 16 Dec 2026 16:00:00 +0000</div>
     <p>FortiHSM protects cryptographic keys with dedicated hardware security and supports the transition to post-quantum cryptography across enterprise environments.…</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds 22 Known Exploited Vulnerabilities to Catalog</a></h3>
+    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Wed, 16 Dec 26 12:00:00 +0000</div>
+    <p>CISA has added 22 new vulnerabilities to its KEV Catalog, based on evidence of active exploitation.</p>
   </div>
 </li>
 <li class="card">
@@ -88,14 +104,6 @@ _Updated: December 16, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization" target="_blank" rel="noopener">Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization</a></h3>
     <div class="meta">Fortinet Blog · Mon, 7 Dec 2026 16:00:00 +0000</div>
     <p>Explore new Fortinet Unified SASE capabilities for post-quantum protection, GenAI visibility, secure private access, and simpler network management.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly" target="_blank" rel="noopener">Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly</a></h3>
-    <div class="meta">Fortinet Blog · Mon, 7 Dec 2026 14:00:00 +0000</div>
-    <p>Takeaways from the 94th INTERPOL General Assembly on AI-enabled crime, public-private cooperation, and disrupting industrialized cybercrime…</p>
   </div>
 </li>
 </ul>
