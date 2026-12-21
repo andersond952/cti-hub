@@ -7,9 +7,17 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 20, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 21, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/977383694/0/fortinet/blogs~How-AI-Is-Accelerating-Cyberattacks" target="_blank" rel="noopener">How AI Is Accelerating Cyberattacks</a></h3>
+    <div class="meta">Fortinet Blog · Mon, 21 Dec 2026 16:00:00 +0000</div>
+    <p>Explore how AI accelerates vulnerability discovery and attack workflows, and why security teams need layered protection and threat-informed defense.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -96,14 +104,6 @@ _Updated: December 20, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976198856/0/fortinet/blogs~Your-First-Days-of-PostQuantum-Cryptography-Readiness" target="_blank" rel="noopener">Your First 90 Days of Post-Quantum Cryptography Readiness</a></h3>
     <div class="meta">Fortinet Blog · Tue, 8 Dec 2026 14:00:00 +0000</div>
     <p>Learn how Fortinet helps organizations prepare for post-quantum cryptography through discovery, risk reporting, hybrid protection, and migration planning.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization" target="_blank" rel="noopener">Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization</a></h3>
-    <div class="meta">Fortinet Blog · Mon, 7 Dec 2026 16:00:00 +0000</div>
-    <p>Explore new Fortinet Unified SASE capabilities for post-quantum protection, GenAI visibility, secure private access, and simpler network management.…</p>
   </div>
 </li>
 </ul>
