@@ -7,9 +7,17 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 21, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 22, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/977437949/0/fortinet/blogs~ARTEX-and-the-Rise-of-Autonomous-AI-Attack-Campaigns" target="_blank" rel="noopener">ARTEX and the Rise of Autonomous AI Attack Campaigns</a></h3>
+    <div class="meta">Fortinet Blog · Tue, 22 Dec 2026 16:00:00 +0000</div>
+    <p>ARTEX accelerates reconnaissance, credential abuse, and intrusion. Learn how layered defenses reduce exposure and help security teams respond faster.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -96,14 +104,6 @@ _Updated: December 21, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976213850/0/fortinet/blogs~Cybersecurity-Requires-New-Skills-Certifications-Help-Close-the-Gap" target="_blank" rel="noopener">Cybersecurity Requires New Skills, Certifications Help Close the Gap</a></h3>
     <div class="meta">Fortinet Blog · Tue, 8 Dec 2026 16:00:00 +0000</div>
     <p>Move from identifying the changing skills gap to how organizations can build and validate the skills they need.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/976198856/0/fortinet/blogs~Your-First-Days-of-PostQuantum-Cryptography-Readiness" target="_blank" rel="noopener">Your First 90 Days of Post-Quantum Cryptography Readiness</a></h3>
-    <div class="meta">Fortinet Blog · Tue, 8 Dec 2026 14:00:00 +0000</div>
-    <p>Learn how Fortinet helps organizations prepare for post-quantum cryptography through discovery, risk reporting, hybrid protection, and migration planning.…</p>
   </div>
 </li>
 </ul>
