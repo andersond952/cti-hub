@@ -1,21 +1,109 @@
 ---
 layout: default
-title: Firehose — December 21, 2026
+title: Firehose — December 22, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-21
+# Daily CTI Firehose — 2026-12-22
 
-_Feeds: 8 | Items: 115 | Keyword filter: none_
+_Feeds: 8 | Items: 105 | Keyword filter: none_
 
 <ul class="cards">
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/quest_diagnostics_9f0b065b16.jpg" alt="preview">
+  <img src="https://cms.therecord.media/uploads/burnham_20261216_flickr_0e234332b0.jpg" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/quest-cyberattack-data-sec" target="_blank" rel="noopener">Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 21 Dec 2026 16:15:00 GMT</div>
-    <p>Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.</p>
+    <h3><a href="https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development" target="_blank" rel="noopener">UK PM tells ministers to move faster on cyber defense as AI risk accelerates</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 22 Dec 2026 16:20:00 GMT</div>
+    <p>Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/usps_4c9968eebc.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/usps-contained-cyberattack-after-suspicious-activity" target="_blank" rel="noopener">USPS says it contained cyberattack after finding suspicious activity on servers</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 22 Dec 2026 15:30:00 GMT</div>
+    <p>After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Pharmacy_8f1f9b0058.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/russia-pharmacies-cyberattack-outage" target="_blank" rel="noopener">Suspected cyberattack disrupts major Russian pharmacy chains</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 22 Dec 2026 14:15:00 GMT</div>
+    <p>Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/missile_airplane_military_5aa889b7df.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies" target="_blank" rel="noopener">AI agents used in hacking campaign targeting US, European defense industries</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 22 Dec 2026 12:19:00 GMT</div>
+    <p>In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and dete...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Screenshot_2026_12_22_at_11_48_04_d01fd85a66.png" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism" target="_blank" rel="noopener">British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 22 Dec 2026 11:55:00 GMT</div>
+    <p>British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue &amp; Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/diaryimages/images/isc-20261222-1.jpeg" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33648" target="_blank" rel="noopener">1.1.1.1 Leaves Belgium: What About Your IoT Devices&amp;#x3f;, (Tue, Dec 22nd)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Tue, 22 Dec 2026 06:48:16 GMT</div>
+    <p>1.1.1.1 Leaves Belgium: What About Your IoT Devices?, Author: Xavier Mertens</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33646" target="_blank" rel="noopener">ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Tue, 22 Dec 2026 02:00:02 GMT</div>
+    <p>ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, Author: Johannes Ullrich</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Incident-response-1.jpg" alt="preview">
+  <div>
+    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/" target="_blank" rel="noopener">Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</a></h3>
+    <div class="meta">Microsoft Security Blog · Tue, 22 Dec 2026 02:00:00 +0000</div>
+    <p>Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0708e08cf8273efe/6a6b94fd5c63704e75106890/trust-puzzle-yusnizam-getty-1409309926.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement" target="_blank" rel="noopener">AI Auditors Are Training Up to Find Proof of Governance In Action</a></h3>
+    <div class="meta">Dark Reading · Mon, 21 Dec 2026 23:18:38 GMT</div>
+    <p>A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn&#x27;t just a vague checklist filed someplace; it&#x27;s being followed and enforced.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt84c9d0504551be17/6b299f0b01ac54fcad145e96/fakeinterview-Witthaya_Prasongsin-Getty-2254753754.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews" target="_blank" rel="noopener">1Password Breach Illustrates the Dangers of Fake Interviews</a></h3>
+    <div class="meta">Dark Reading · Mon, 21 Dec 2026 21:48:37 GMT</div>
+    <p>A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blteb9b20cf443283ad/6b29855c7f74f904b97ed25c/pigbutchring-celiaosk-Getty-1419425635.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains" target="_blank" rel="noopener">Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains</a></h3>
+    <div class="meta">Dark Reading · Mon, 21 Dec 2026 19:31:58 GMT</div>
+    <p>The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_AI-agents.jpg" alt="preview">
+  <div>
+    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/" target="_blank" rel="noopener">Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</a></h3>
+    <div class="meta">Microsoft Security Blog · Mon, 21 Dec 2026 16:48:41 +0000</div>
+    <p>CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.</p>
   </div>
 </li>
 <li class="card">
@@ -27,27 +115,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/tripoli_libya_ahmed_almakhzanji_unsplash_475972fee4.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted" target="_blank" rel="noopener">Hackers target Libyan state-owned telecom provider, disrupting government services</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 21 Dec 2026 15:00:00 GMT</div>
-    <p>Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d8d5e9636d74624/6b25c1c8badfa8c64268abf6/wake_up_Olga_Ihnatsyeva_getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call" target="_blank" rel="noopener">America&#x27;s Cybersecurity Wake-Up Call</a></h3>
     <div class="meta">Dark Reading · Mon, 21 Dec 2026 14:00:24 GMT</div>
     <p>How the US cybersecurity community can put its expertise and know-how behind solutions to today&#x27;s mounting risk.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/Eurostar_b251805594.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/eurostar-cyberattack-europe-trains" target="_blank" rel="noopener">Rail operator Eurostar discloses data breach involving third-party software provider</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 21 Dec 2026 13:15:00 GMT</div>
-    <p>European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.</p>
   </div>
 </li>
 <li class="card">
@@ -88,22 +160,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://isc.sans.edu/diary/rss/33642" target="_blank" rel="noopener">ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)</a></h3>
     <div class="meta">SANS Internet Storm Center · Mon, 21 Dec 2026 02:05:17 GMT</div>
     <p>ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, Author: Johannes Ullrich</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump" target="_blank" rel="noopener">Senate approves FISA renewal, sending it to Trump</a></h3>
-    <div class="meta">Recorded Future (Blog) · Sun, 20 Dec 2026 16:43:00 GMT</div>
-    <p>Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/kirsten_davies_billington_2026_aab4faaf40.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns" target="_blank" rel="noopener">Cyber czar nominee in jeopardy as lawmakers adjourn for the year</a></h3>
-    <div class="meta">Recorded Future (Blog) · Sun, 20 Dec 2026 16:22:00 GMT</div>
-    <p>Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.</p>
   </div>
 </li>
 <li class="card">
@@ -195,7 +251,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall" target="_blank" rel="noopener">Abbott Suffers 14M+ Data Breach &amp;amp; Class 1 Device Recall</a></h3>
     <div class="meta">Dark Reading · Thu, 17 Dec 2026 22:35:32 GMT</div>
@@ -395,27 +451,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-spycloud/5.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank" rel="noopener">AI Attack Tools are Making Margin Calls on Tech Debt</a></h3>
-    <div class="meta">Krebs on Security · Wed, 16 Dec 2026 03:00:29 +0000</div>
-    <p>The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platfor...</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses" target="_blank" rel="noopener">LG Probe Puts South Korea&#x27;s Industrial Cyber Defenses Under Scrutiny</a></h3>
     <div class="meta">Dark Reading · Wed, 16 Dec 2026 01:00:00 GMT</div>
     <p>Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33628" target="_blank" rel="noopener">Who Can Pull the Plug on December 24&amp;#x3f;, (Wed, Dec 16th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Wed, 16 Dec 2026 00:11:40 GMT</div>
-    <p>Who Can Pull the Plug on December 24?, Author:</p>
   </div>
 </li>
 <li class="card">
@@ -451,11 +491,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/KuppingerCole-2.jpg" alt="preview">
+  <img src="https://icons.duckduckgo.com/ip3/www.microsoft.com.ico" alt="preview">
   <div>
     <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/" target="_blank" rel="noopener">Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</a></h3>
     <div class="meta">Microsoft Security Blog · Tue, 15 Dec 2026 19:15:00 +0000</div>
-    <p>Microsoft is named a Leader in the KuppingerCole Analysts Leadership Compass for AI-SPM 2026 . Explore AI security posture management across agents, data, and identities.</p>
+    <p>AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing autonomy. Every one of thos...</p>
   </div>
 </li>
 <li class="card">
@@ -467,26 +507,18 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://isc.sans.edu/diaryimages/images/applepatchesdec2026.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33626" target="_blank" rel="noopener">Apple Patches December 2026, (Tue, Dec 15th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Tue, 15 Dec 2026 13:33:19 GMT</div>
-    <p>Apple Patches December 2026, Author: Johannes Ullrich</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08" target="_blank" rel="noopener">Siemens Polarion</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Tue, 15 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and reco...</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12" target="_blank" rel="noopener">Siemens SICAM FCM Configurator</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Tue, 15 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigation...</p>
   </div>
 </li>
@@ -683,14 +715,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/12/cryptomus-heleket-appeal.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/" target="_blank" rel="noopener">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a></h3>
-    <div class="meta">Krebs on Security · Fri, 11 Dec 2026 13:07:34 +0000</div>
-    <p>Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks sin...</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games" target="_blank" rel="noopener">Researchers Trick Offensive AI Agents Into Playing Video Games</a></h3>
@@ -704,14 +728,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage" target="_blank" rel="noopener">Who Knew DNA Could Secure Data Storage?</a></h3>
     <div class="meta">Dark Reading · Thu, 10 Dec 2026 20:38:29 GMT</div>
     <p>New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwNDI0LUFiTlMxVg?image-dimensions=999x560&amp;revision=5" alt="preview">
-  <div>
-    <h3><a href="https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424" target="_blank" rel="noopener">From first alert to verified outcome: How to operationalize Microsoft Perception</a></h3>
-    <div class="meta">Microsoft Security Blog · Thu, 10 Dec 2026 20:37:18 +0000</div>
-    <p>Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control. In a matter of weeks, ARTEX we...</p>
   </div>
 </li>
 <li class="card">
@@ -779,14 +795,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a></h3>
-    <div class="meta">Krebs on Security · Wed, 09 Dec 2026 00:42:14 +0000</div>
-    <p>Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet u...</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes" target="_blank" rel="noopener">Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes</a></h3>
@@ -808,14 +816,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months" target="_blank" rel="noopener">Massive GitHub Infostealer Campaign Faked Legitimacy for Months</a></h3>
     <div class="meta">Dark Reading · Tue, 08 Dec 2026 21:19:05 GMT</div>
     <p>A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-8-1024x683.webp" alt="preview">
-  <div>
-    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/" target="_blank" rel="noopener">ClickFix campaign targets crypto users with AI coding agent</a></h3>
-    <div class="meta">Microsoft Security Blog · Tue, 08 Dec 2026 19:31:32 +0000</div>
-    <p>In this article Attack chain overview Mitigation and protection guidance References Learn more Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that installs a malicious browser extension and ab...</p>
   </div>
 </li>
 <li class="card">
@@ -848,86 +848,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures" target="_blank" rel="noopener">FBI: Artex Won&#x27;t Wait for Human-Speed Containment Measures</a></h3>
     <div class="meta">Dark Reading · Mon, 07 Dec 2026 21:35:47 GMT</div>
     <p>A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk" target="_blank" rel="noopener">Access Reviews Are Compliance Theater; Here&#x27;s What Actually Reduces Risk</a></h3>
-    <div class="meta">Dark Reading · Mon, 07 Dec 2026 18:20:28 GMT</div>
-    <p>Most of today&#x27;s access reviews focus on compliance rather than effectiveness. This is what you should do instead.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day" target="_blank" rel="noopener">Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw</a></h3>
-    <div class="meta">Dark Reading · Mon, 07 Dec 2026 15:55:18 GMT</div>
-    <p>An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users&#x27; Outlook Web Access sessions.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs" target="_blank" rel="noopener">Millions of PLCs at Risk From 40 New CODESYS Bugs</a></h3>
-    <div class="meta">Dark Reading · Fri, 04 Dec 2026 20:39:25 GMT</div>
-    <p>Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn&#x27;t a simple solution.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/" target="_blank" rel="noopener">Lawmakers Probe Data Security at ID Verification Firms</a></h3>
-    <div class="meta">Krebs on Security · Wed, 02 Dec 2026 15:17:48 +0000</div>
-    <p>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers ...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/11/ransomwarehelp.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/" target="_blank" rel="noopener">CTO of ‘RansomwareHelp’ Indicted for Wire Fraud</a></h3>
-    <div class="meta">Krebs on Security · Sat, 21 Nov 2026 00:36:39 +0000</div>
-    <p>The chief technology officer and co-founder of ransomwarehelp.com , a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI st...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/11/zoom-reporturi.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/" target="_blank" rel="noopener">Attackers Used Optimizely to A/B Test Malware on Top Websites</a></h3>
-    <div class="meta">Krebs on Security · Wed, 18 Nov 2026 02:52:04 +0000</div>
-    <p>At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely , a company that helps websites customize user experiences...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/11/haise-ramp-kela.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/" target="_blank" rel="noopener">Who Runs the Ransomware Group Qilin?</a></h3>
-    <div class="meta">Krebs on Security · Wed, 11 Nov 2026 18:06:01 +0000</div>
-    <p>The cybercrime group Qilin has emerged as the world’s most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, a...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/11/ss-orangemencomputer.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/" target="_blank" rel="noopener">Microsoft Fixes Nearly 1,100 Security Vulnerabilities</a></h3>
-    <div class="meta">Krebs on Security · Tue, 10 Nov 2026 21:55:03 +0000</div>
-    <p>Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month’s Patch Tuesday addresses 63 critical flaws — including...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/11/synthient-whitehouse.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/" target="_blank" rel="noopener">Want to Rent an Internet Address at the White House?</a></h3>
-    <div class="meta">Krebs on Security · Thu, 05 Nov 2026 04:36:17 +0000</div>
-    <p>Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services ...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/11/xcpe-map.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/" target="_blank" rel="noopener">Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies</a></h3>
-    <div class="meta">Krebs on Security · Tue, 03 Nov 2026 02:24:31 +0000</div>
-    <p>Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user’s Internet connection out to strangers and...</p>
   </div>
 </li>
 </ul>
