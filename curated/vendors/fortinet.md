@@ -7,9 +7,17 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 22, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 23, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/977526749/0/fortinet/blogs~Successful-SASE-Starts-with-a-Business-Decision" target="_blank" rel="noopener">Successful SASE Starts with a Business Decision</a></h3>
+    <div class="meta">Fortinet Blog · Wed, 23 Dec 2026 14:00:00 +0000</div>
+    <p>Build a SASE business case around measurable outcomes, the right operating model, and a phased rollout that simplifies networking and security.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -96,14 +104,6 @@ _Updated: December 22, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976385081/0/fortinet/blogs~Beyond-Traditional-Attack-Tools-Investigating-the-Network-Behavior-of-AIDriven-Attacks" target="_blank" rel="noopener">Beyond Traditional Attack Tools: Investigating the Network Behavior of AI-Driven Attacks</a></h3>
     <div class="meta">Fortinet Blog · Wed, 9 Dec 2026 16:00:00 +0000</div>
     <p>Fortinet lab tests show how AI agents generate attack tools and adapt their tactics—and how FortiNDR detects the network behaviors behind these attacks.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/976213850/0/fortinet/blogs~Cybersecurity-Requires-New-Skills-Certifications-Help-Close-the-Gap" target="_blank" rel="noopener">Cybersecurity Requires New Skills, Certifications Help Close the Gap</a></h3>
-    <div class="meta">Fortinet Blog · Tue, 8 Dec 2026 16:00:00 +0000</div>
-    <p>Move from identifying the changing skills gap to how organizations can build and validate the skills they need.…</p>
   </div>
 </li>
 </ul>
