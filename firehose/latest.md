@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Firehose — December 24, 2026
+title: Firehose — December 25, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-24
+# Daily CTI Firehose — 2026-12-25
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
@@ -16,6 +16,14 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats" target="_blank" rel="noopener">[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats</a></h3>
     <div class="meta">Dark Reading · 2027-02-09T16:00:00.000Z</div>
     <p></p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/diaryimages/images/2026-12-25_10-22-25.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33654" target="_blank" rel="noopener">Wireshark&#x27;s Distribution Feature, (Fri, Dec 25th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Fri, 25 Dec 2026 10:15:10 GMT</div>
+    <p>Wireshark&#x27;s Distribution Feature, Author: Didier Stevens</p>
   </div>
 </li>
 <li class="card">
@@ -483,10 +491,10 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01" target="_blank" rel="noopener">OFFIS DCMTK</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2...</p>
   </div>
 </li>
@@ -528,14 +536,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire" target="_blank" rel="noopener">UAE, Saudi Institutions Targeted by Hackers for Hire</a></h3>
     <div class="meta">Dark Reading · Thu, 17 Dec 2026 06:00:00 GMT</div>
     <p>A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://icons.duckduckgo.com/ip3/isc.sans.edu.ico" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33634" target="_blank" rel="noopener">ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Thu, 17 Dec 2026 02:55:12 GMT</div>
-    <p>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</p>
   </div>
 </li>
 <li class="card">
