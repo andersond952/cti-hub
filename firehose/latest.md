@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Firehose — December 25, 2026
+title: Firehose — December 26, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-25
+# Daily CTI Firehose — 2026-12-26
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
@@ -227,7 +227,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-flashpoint/1.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-spycloud/1.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" target="_blank" rel="noopener">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a></h3>
     <div class="meta">Krebs on Security · Mon, 21 Dec 2026 23:05:56 +0000</div>
