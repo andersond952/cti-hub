@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Firehose — December 26, 2026
+title: Firehose — December 27, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-26
+# Daily CTI Firehose — 2026-12-27
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
@@ -16,6 +16,14 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats" target="_blank" rel="noopener">[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats</a></h3>
     <div class="meta">Dark Reading · 2027-02-09T16:00:00.000Z</div>
     <p></p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33656" target="_blank" rel="noopener">Wireshark 5.0.1 Released, (Sun, Dec 27th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Sun, 27 Dec 2026 09:37:43 GMT</div>
+    <p>Wireshark 5.0.1 Released, Author: Didier Stevens</p>
   </div>
 </li>
 <li class="card">
@@ -227,7 +235,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-spycloud/1.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-spycloud/5.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" target="_blank" rel="noopener">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a></h3>
     <div class="meta">Krebs on Security · Mon, 21 Dec 2026 23:05:56 +0000</div>
@@ -411,11 +419,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one" target="_blank" rel="noopener">What We Missed: Chinese Code Found in Air Force&#x27;s Platform One</a></h3>
     <div class="meta">Dark Reading · Thu, 17 Dec 2026 21:30:07 GMT</div>
-    <p>In this video, Dark Reading editors discuss some of the news they didn&#x27;t get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.</p>
+    <p>In this video, Dark Reading editors discuss some of the news they didn&#x27;t get a chance to cover, including a new warning from Microsoft on AI safety.</p>
   </div>
 </li>
 <li class="card">
@@ -483,10 +491,10 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09" target="_blank" rel="noopener">Tycon Systems TPDIN-SC48-20</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary co...</p>
   </div>
 </li>
@@ -520,14 +528,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02" target="_blank" rel="noopener">Oxford Instruments Imaris Viewer</a></h3>
     <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11....</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://isc.sans.edu/diaryimages/images/Mishal_Thomas_pic1.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33596" target="_blank" rel="noopener">Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &amp;#x5b;Guest Diary&amp;#x5d;, (Thu, Dec 17th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Thu, 17 Dec 2026 11:41:08 GMT</div>
-    <p>[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program] Introduction In July 2026, an ISC diary described scanners looking for Model Context Protocol (MCP) servers on an ordinary web host: about 200 r...</p>
   </div>
 </li>
 <li class="card">
