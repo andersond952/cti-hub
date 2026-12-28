@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Firehose — December 27, 2026
+title: Firehose — December 28, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-27
+# Daily CTI Firehose — 2026-12-28
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
@@ -16,6 +16,62 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats" target="_blank" rel="noopener">[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats</a></h3>
     <div class="meta">Dark Reading · 2027-02-09T16:00:00.000Z</div>
     <p></p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/arizona-cyberattack-university-ai" target="_blank" rel="noopener">University of Arizona delays classes after cyberattack</a></h3>
+    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 19:15:00 GMT</div>
+    <p>A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/brain_1_65ffe32af5.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/cyberattack-disrupts-access-to-science-journals" target="_blank" rel="noopener">Cyberattack disrupts access to hundreds of scientific journals</a></h3>
+    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 18:59:00 GMT</div>
+    <p>Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/cyberattack-targets-hamburg-hacker-conference" target="_blank" rel="noopener">Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</a></h3>
+    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 17:15:00 GMT</div>
+    <p>The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Coinbase_d8f689fd59.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/coinbase-crypto-theft-cyberattack" target="_blank" rel="noopener">Coinbase confirms security incident after $84 million stolen on Christmas Day</a></h3>
+    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 16:45:00 GMT</div>
+    <p>Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Briefcase_b22e074260.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/france-cyberattack-ransomware-anubis" target="_blank" rel="noopener">French law firm whose clients include Telegram’s Durov confirms cyberattack</a></h3>
+    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 14:45:00 GMT</div>
+    <p>A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility ...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltad4f803119696e03/6b2c3c71488430095ca11e6f/crystalball-powerof-forever-GettyImages-1362755444.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation" target="_blank" rel="noopener">Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?</a></h3>
+    <div class="meta">Dark Reading · Mon, 28 Dec 2026 14:00:00 GMT</div>
+    <p>A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Three Known Exploited Vulnerabilities to Catalog</a></h3>
+    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Mon, 28 Dec 26 12:00:00 +0000</div>
+    <p>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA10...</p>
   </div>
 </li>
 <li class="card">
@@ -35,14 +91,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/pentagon_dod_sign_88f707b288.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking" target="_blank" rel="noopener">Pentagon turns to private sector to bolster offensive cyber capabilities</a></h3>
-    <div class="meta">Recorded Future (Blog) · Thu, 24 Dec 2026 15:00:00 GMT</div>
-    <p>The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting" target="_blank" rel="noopener">The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting</a></h3>
@@ -56,14 +104,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk" target="_blank" rel="noopener">As AI Finds More Flaws, Insurers Debate the Breach Risk</a></h3>
     <div class="meta">Dark Reading · Thu, 24 Dec 2026 14:00:33 GMT</div>
     <p>The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/Support_Forces_of_Ukraine_soldier_installing_a_Starlink_terminal_1c3952720c.png" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits" target="_blank" rel="noopener">SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington</a></h3>
-    <div class="meta">Recorded Future (Blog) · Thu, 24 Dec 2026 09:30:00 GMT</div>
-    <p>SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. gove...</p>
   </div>
 </li>
 <li class="card">
@@ -83,27 +123,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/moneygram-new-york-state-5-million-settlement" target="_blank" rel="noopener">MoneyGram agrees to $5 million settlement after 2024 cyberattack</a></h3>
-    <div class="meta">Recorded Future (Blog) · Wed, 23 Dec 2026 21:25:00 GMT</div>
-    <p>New York state&#x27;s Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks" target="_blank" rel="noopener">Carnegie Mellon, Duke Face AI-Assisted Cyberattacks</a></h3>
     <div class="meta">Dark Reading · Wed, 23 Dec 2026 20:00:16 GMT</div>
     <p>The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/omaha-cyberattack-ransomware-nebraska" target="_blank" rel="noopener">City of Omaha confirms ransomware attack as states declare cyber emergencies</a></h3>
-    <div class="meta">Recorded Future (Blog) · Wed, 23 Dec 2026 20:00:00 GMT</div>
-    <p>The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.</p>
   </div>
 </li>
 <li class="card">
@@ -120,14 +144,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza" target="_blank" rel="noopener">&#x27;SyncPress&#x27; Campaign Kicks Off WordPress Attackapalooza</a></h3>
     <div class="meta">Dark Reading · Wed, 23 Dec 2026 17:05:31 GMT</div>
     <p>A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/fidelity-uk-investment-platform-data-breach" target="_blank" rel="noopener">Fidelity becomes latest UK investment platform to report data breach</a></h3>
-    <div class="meta">Recorded Future (Blog) · Wed, 23 Dec 2026 16:30:00 GMT</div>
-    <p>The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.</p>
   </div>
 </li>
 <li class="card">
@@ -235,7 +251,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-spycloud/5.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-flashpoint/1.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" target="_blank" rel="noopener">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a></h3>
     <div class="meta">Krebs on Security · Mon, 21 Dec 2026 23:05:56 +0000</div>
@@ -419,11 +435,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one" target="_blank" rel="noopener">What We Missed: Chinese Code Found in Air Force&#x27;s Platform One</a></h3>
     <div class="meta">Dark Reading · Thu, 17 Dec 2026 21:30:07 GMT</div>
-    <p>In this video, Dark Reading editors discuss some of the news they didn&#x27;t get a chance to cover, including a new warning from Microsoft on AI safety.</p>
+    <p>In this video, Dark Reading editors discuss some of the news they didn&#x27;t get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.</p>
   </div>
 </li>
 <li class="card">
@@ -475,18 +491,18 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Three Known Exploited Vulnerabilities to Catalog</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
-    <p>CISA has added three new vulnerabilities to its KEV Catalog, based on evidence of active exploitation.</p>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <p>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-15...</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08" target="_blank" rel="noopener">Tozed Kangwei ZLT X300 5G CPE Router</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT ...</p>
   </div>
 </li>
@@ -645,9 +661,9 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05" target="_blank" rel="noopener">Schneider Electric PowerLogic Engineering Suite</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17" target="_blank" rel="noopener">Siemens WIBU CodeMeter Runtime</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control ...</p>
+    <p>View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has release...</p>
   </div>
 </li>
 <li class="card">
@@ -669,17 +685,17 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Two Known Exploited Vulnerabilities to Catalog</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14" target="_blank" rel="noopener">Siemens SIMATIC S7 PLCs Web Server</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ...</p>
+    <p>View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devic...</p>
   </div>
 </li>
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14" target="_blank" rel="noopener">Siemens SIMATIC S7 PLCs Web Server</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Two Known Exploited Vulnerabilities to Catalog</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devic...</p>
+    <p>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ...</p>
   </div>
 </li>
 <li class="card">
@@ -701,17 +717,17 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17" target="_blank" rel="noopener">Siemens WIBU CodeMeter Runtime</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18" target="_blank" rel="noopener">Siemens debsbom</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has release...</p>
+    <p>View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise ...</p>
   </div>
 </li>
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08" target="_blank" rel="noopener">Siemens Polarion</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05" target="_blank" rel="noopener">Schneider Electric PowerLogic Engineering Suite</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and reco...</p>
+    <p>View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control ...</p>
   </div>
 </li>
 <li class="card">
@@ -744,14 +760,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03" target="_blank" rel="noopener">Schneider Electric Google Brotli Decoder</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts sev...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18" target="_blank" rel="noopener">Siemens debsbom</a></h3>
-    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise ...</p>
   </div>
 </li>
 <li class="card">
@@ -864,14 +872,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation" target="_blank" rel="noopener">Critical Microsoft &#x27;NemesIIS&#x27; Flaw Under Active Exploitation</a></h3>
     <div class="meta">Dark Reading · Wed, 09 Dec 2026 22:52:05 GMT</div>
     <p>CVE-2026-142748, a remote code execution flaw affecting Microsoft&#x27;s Internet Information Services (IIS), could have a broad reach across the tech ecosystem.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack" target="_blank" rel="noopener">Fortra Confirms Cobalt Strike Disruption Was a Cyberattack</a></h3>
-    <div class="meta">Dark Reading · Wed, 09 Dec 2026 21:14:07 GMT</div>
-    <p>The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.</p>
   </div>
 </li>
 <li class="card">
