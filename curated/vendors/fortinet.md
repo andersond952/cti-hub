@@ -7,9 +7,17 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 27, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 28, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/978140300/0/fortinet/blogs~Secure-the-Browser-without-Replacing-the-Browser" target="_blank" rel="noopener">Secure the Browser without Replacing the Browser</a></h3>
+    <div class="meta">Fortinet Blog · Mon, 28 Dec 2026 14:00:00 +0000</div>
+    <p>FortiSASE Secure Browser adds browser-level protection without replacing Chrome or Edge, helping protect sensitive data and simplify security operations.…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -96,14 +104,6 @@ _Updated: December 27, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT" target="_blank" rel="noopener">Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT</a></h3>
     <div class="meta">Fortinet Blog · Thu, 10 Dec 2026 14:00:00 +0000</div>
     <p>FortiGuard Labs analyzes a phishing campaign that uses fake customer complaints to deliver Nvalt, a Python-based RMM tool, and the PureHVNC remote access trojan…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/976385081/0/fortinet/blogs~Beyond-Traditional-Attack-Tools-Investigating-the-Network-Behavior-of-AIDriven-Attacks" target="_blank" rel="noopener">Beyond Traditional Attack Tools: Investigating the Network Behavior of AI-Driven Attacks</a></h3>
-    <div class="meta">Fortinet Blog · Wed, 9 Dec 2026 16:00:00 +0000</div>
-    <p>Fortinet lab tests show how AI agents generate attack tools and adapt their tactics—and how FortiNDR detects the network behaviors behind these attacks.…</p>
   </div>
 </li>
 </ul>
