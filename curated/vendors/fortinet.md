@@ -7,9 +7,17 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 28, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 29, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
+<li class="card">
+  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
+  <div>
+    <h3><a href="https://feeds.fortinet.com/~/978196715/0/fortinet/blogs~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data" target="_blank" rel="noopener">Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data</a></h3>
+    <div class="meta">Fortinet Blog · Tue, 29 Dec 2026 14:00:00 +0000</div>
+    <p>FortiGuard Labs examines a multistage Windows malware campaign that uses Microsoft impersonation and malicious browser extensions to steal financial data…</p>
+  </div>
+</li>
 <li class="card">
   <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
   <div>
@@ -96,14 +104,6 @@ _Updated: December 28, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976513001/0/fortinet/blogs~Keep-FortiGate-Protection-Current-with-FortiGuard-Services" target="_blank" rel="noopener">Keep FortiGate Protection Current with FortiGuard Services</a></h3>
     <div class="meta">Fortinet Blog · Thu, 10 Dec 2026 16:00:00 +0000</div>
     <p>Learn how FortiGuard Security Services keep FortiGate protection current and what’s included in the NGFW Service Bundle, formerly Unified Threat Protection.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://feeds.fortinet.com/content/dam/fortinet-blog/fortinet-logo-white.svg" alt="preview">
-  <div>
-    <h3><a href="https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT" target="_blank" rel="noopener">Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT</a></h3>
-    <div class="meta">Fortinet Blog · Thu, 10 Dec 2026 14:00:00 +0000</div>
-    <p>FortiGuard Labs analyzes a phishing campaign that uses fake customer complaints to deliver Nvalt, a Python-based RMM tool, and the PureHVNC remote access trojan…</p>
   </div>
 </li>
 </ul>
