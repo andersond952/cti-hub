@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Firehose — December 28, 2026
+title: Firehose — December 29, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-28
+# Daily CTI Firehose — 2026-12-29
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
@@ -19,43 +19,83 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg" alt="preview">
+  <img src="https://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/arizona-cyberattack-university-ai" target="_blank" rel="noopener">University of Arizona delays classes after cyberattack</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 19:15:00 GMT</div>
-    <p>A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.</p>
+    <h3><a href="https://therecord.media/starlink-hack-vienna-students" target="_blank" rel="noopener">Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 16:45:00 GMT</div>
+    <p>Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/brain_1_65ffe32af5.jpg" alt="preview">
+  <img src="https://cms.therecord.media/uploads/Google_1_86308e03b0.jpg" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/cyberattack-disrupts-access-to-science-journals" target="_blank" rel="noopener">Cyberattack disrupts access to hundreds of scientific journals</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 18:59:00 GMT</div>
-    <p>Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.</p>
+    <h3><a href="https://therecord.media/google-gemini-cyberattack-ai" target="_blank" rel="noopener">Testing environment for two AI models penetrated by attacker, Google says</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 15:45:00 GMT</div>
+    <p>A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg" alt="preview">
+  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/cyberattack-targets-hamburg-hacker-conference" target="_blank" rel="noopener">Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 17:15:00 GMT</div>
-    <p>The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.</p>
+    <h3><a href="https://isc.sans.edu/diary/rss/33660" target="_blank" rel="noopener">ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Tue, 29 Dec 2026 15:39:31 GMT</div>
+    <p>ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, Author: Johannes Ullrich</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/Coinbase_d8f689fd59.jpg" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4c7f8bd3b9d5e81d/6b2c1f1bf60ce6cf63b66476/aitrend-Techa_Tungateja-Getty-2284440452.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/coinbase-crypto-theft-cyberattack" target="_blank" rel="noopener">Coinbase confirms security incident after $84 million stolen on Christmas Day</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 16:45:00 GMT</div>
-    <p>Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.</p>
+    <h3><a href="https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now" target="_blank" rel="noopener">3 AI Adoption Risks That Can Be Corrected — If You Act Now</a></h3>
+    <div class="meta">Dark Reading · Tue, 29 Dec 2026 14:30:00 GMT</div>
+    <p>Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/Briefcase_b22e074260.jpg" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbd237808971a2f10/6b2b05e0f60ce69d01b6615e/lifesaver_dominoes_Pla2na_getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/france-cyberattack-ransomware-anubis" target="_blank" rel="noopener">French law firm whose clients include Telegram’s Durov confirms cyberattack</a></h3>
-    <div class="meta">Recorded Future (Blog) · Mon, 28 Dec 2026 14:45:00 GMT</div>
-    <p>A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility ...</p>
+    <h3><a href="https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention" target="_blank" rel="noopener">Panic, Prepare &amp;amp; Nothing Happens: The Paradox of Crisis Prevention</a></h3>
+    <div class="meta">Dark Reading · Tue, 29 Dec 2026 14:00:00 GMT</div>
+    <p>Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/ave_calvar_8_8xu_Jp8_M_unsplash_a03b8ab318.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/citrix-cyberattack-breach-cloud" target="_blank" rel="noopener">Citrix says breach exposed customers’ device management credentials</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 13:30:00 GMT</div>
+    <p>Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Yale_New_Haven_Hospital_1_a8b733c22b.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach" target="_blank" rel="noopener">Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 13:27:00 GMT</div>
+    <p>The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor ...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/FSB_Moscow_37efaae36d.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/russia-ukraine-cyber-arrest-fsb" target="_blank" rel="noopener">Russia arrests cybersecurity executive suspected of spying for Ukraine</a></h3>
+    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 13:00:00 GMT</div>
+    <p>Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/diaryimages/images/Trevor_Baumann_pic1.png" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33658" target="_blank" rel="noopener">Scan or Attack&amp;#x3f; 51 ToolShell Requests Hit My Honeypot &amp;#x5b;Guest Diary&amp;#x5d;, (Tue, Dec 29th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Tue, 29 Dec 2026 11:22:43 GMT</div>
+    <p>Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], Author: Guy Bruneau</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states" target="_blank" rel="noopener">A Tour of Hacktivism in the United States</a></h3>
+    <div class="meta">Dark Reading · Mon, 28 Dec 2026 14:30:00 GMT</div>
+    <p>Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn&#x27;t hacktivism, and who needs to care about it.</p>
   </div>
 </li>
 <li class="card">
@@ -251,7 +291,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-flashpoint/1.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-spycloud/1.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" target="_blank" rel="noopener">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a></h3>
     <div class="meta">Krebs on Security · Mon, 21 Dec 2026 23:05:56 +0000</div>
@@ -403,22 +443,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33640" target="_blank" rel="noopener">ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Fri, 18 Dec 2026 03:05:10 GMT</div>
-    <p>ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, Author: Johannes Ullrich</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33636" target="_blank" rel="noopener">Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Fri, 18 Dec 2026 01:04:20 GMT</div>
-    <p>Proactive Leadership Communication as Part of Incident Management, Author: Rick Wanner</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean" target="_blank" rel="noopener">LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다</a></h3>
@@ -467,26 +491,26 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02" target="_blank" rel="noopener">DPS Telecom NetGuardian832-G5</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (...</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01" target="_blank" rel="noopener">Crebri Technologies ERP</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Ven...</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07" target="_blank" rel="noopener">Tenda Technology Co. HG15</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Te...</p>
   </div>
 </li>
@@ -848,30 +872,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk" target="_blank" rel="noopener">Sharing Isn&#x27;t Caring: Break One System, Chill a Whole Industry</a></h3>
     <div class="meta">Dark Reading · Thu, 10 Dec 2026 19:38:50 GMT</div>
     <p>Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another" target="_blank" rel="noopener">Emperador Ransomware Attack Spills From One Company to Another</a></h3>
-    <div class="meta">Dark Reading · Thu, 10 Dec 2026 16:33:02 GMT</div>
-    <p>The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses" target="_blank" rel="noopener">Glucose Monitor Bugs Could Open Door to Fatal Overdoses</a></h3>
-    <div class="meta">Dark Reading · Thu, 10 Dec 2026 11:20:00 GMT</div>
-    <p>Diabetes monitors can be hacked, but certain Chinese IoT vendors aren&#x27;t rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt820c354d5ca573ee/6b19ca54fa3103a339eb80f2/webservers-primeimages-Getty-2273302968.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation" target="_blank" rel="noopener">Critical Microsoft &#x27;NemesIIS&#x27; Flaw Under Active Exploitation</a></h3>
-    <div class="meta">Dark Reading · Wed, 09 Dec 2026 22:52:05 GMT</div>
-    <p>CVE-2026-142748, a remote code execution flaw affecting Microsoft&#x27;s Internet Information Services (IIS), could have a broad reach across the tech ecosystem.</p>
   </div>
 </li>
 <li class="card">
