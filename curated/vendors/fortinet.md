@@ -7,7 +7,7 @@ title: Vendor Watch — Fortinet
 
 # Vendor Watch — Fortinet
 
-_Updated: December 29, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
+_Updated: December 30, 2026 • Sources filter: fortinet, fortiguard • Keywords: fortinet, fortios, fortigate, fortiweb, fortiproxy, fortimanager, fortianalyzer, fortinac, fortiswitch, fortiap, fortiedr, forticlient, fortisase_
 
 <ul class="cards">
 <li class="card">
@@ -80,14 +80,6 @@ _Updated: December 29, 2026 • Sources filter: fortinet, fortiguard • Keyword
     <h3><a href="https://feeds.fortinet.com/~/976880576/0/fortinet/blogs~From-Online-Persona-to-Real-Person-Inside-a-Live-Cybercrime-Atlas-Investigation" target="_blank" rel="noopener">From Online Persona to Real Person: Inside a Live Cybercrime Atlas Investigation</a></h3>
     <div class="meta">Fortinet Blog · Tue, 15 Dec 2026 14:00:00 +0000</div>
     <p>Jethro Cornelissen explains how Cybercrime Atlas investigators turn open-source intelligence into actionable leads for law enforcement.…</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/05/MS_Actional-Insights_Links.jpg" alt="preview">
-  <div>
-    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" target="_blank" rel="noopener">Agentic offensive framework used in software supply chain attack affecting hundreds</a></h3>
-    <div class="meta">Microsoft Security Blog · Mon, 14 Dec 2026 18:45:07 +0000</div>
-    <p>Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with M...</p>
   </div>
 </li>
 <li class="card">
