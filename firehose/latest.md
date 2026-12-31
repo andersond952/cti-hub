@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Firehose — December 29, 2026
+title: Firehose — December 31, 2026
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">
 
-# Daily CTI Firehose — 2026-12-29
+# Daily CTI Firehose — 2026-12-31
 
 _Feeds: 8 | Items: 115 | Keyword filter: none_
 
@@ -19,19 +19,115 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg" alt="preview">
+  <img src="https://cms.therecord.media/uploads/brunello_cucinelli_0641ef1e89.jpg" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/starlink-hack-vienna-students" target="_blank" rel="noopener">Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 16:45:00 GMT</div>
-    <p>Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.</p>
+    <h3><a href="https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom" target="_blank" rel="noopener">Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand</a></h3>
+    <div class="meta">Recorded Future (Blog) · Thu, 31 Dec 2026 14:37:00 GMT</div>
+    <p>The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/Google_1_86308e03b0.jpg" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd066ef06ad2271b4/6b2c2d6b7586536e29af9591/analytics-andreypopov-getty-2264719422.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/google-gemini-cyberattack-ai" target="_blank" rel="noopener">Testing environment for two AI models penetrated by attacker, Google says</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 15:45:00 GMT</div>
-    <p>A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.</p>
+    <h3><a href="https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security" target="_blank" rel="noopener">Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security</a></h3>
+    <div class="meta">Dark Reading · Thu, 31 Dec 2026 14:30:54 GMT</div>
+    <p></p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/ANSSI_9afa0eb9cf.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/france-cyberattacks-website-offline" target="_blank" rel="noopener">France pulls the plug on state websites amid ‘unprecedented’ hacks</a></h3>
+    <div class="meta">Recorded Future (Blog) · Thu, 31 Dec 2026 14:15:00 GMT</div>
+    <p>The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public ser...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4ae72fd6f56a5013/6b23e73c52e72e42888fe7e0/Good_news-jadamprostore-GettyImages-1362465371.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026" target="_blank" rel="noopener">The Good News: Cybersecurity&#x27;s Bright Spots in 2026</a></h3>
+    <div class="meta">Dark Reading · Thu, 31 Dec 2026 14:00:00 GMT</div>
+    <p>Security leaders share the positive cybersecurity developments of 2026, from AI-assisted vulnerability fixes to broad collaboration against threats.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Spain_WC_557cb184e2.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/spain-football-rfef-cyberattack" target="_blank" rel="noopener">Spanish soccer federation hit by cyberattack ahead of winter transfer window</a></h3>
+    <div class="meta">Recorded Future (Blog) · Thu, 31 Dec 2026 13:15:00 GMT</div>
+    <p>Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/diaryimages/images/IMG_1323.jpeg" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33664" target="_blank" rel="noopener">SANS Wouldn&#x27;t Fire Me, So I Fired Myself, (Thu, Dec 31st)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Thu, 31 Dec 2026 12:39:55 GMT</div>
+    <p>SANS Wouldn&#x27;t Fire Me, So I Fired Myself, Author: Johannes Ullrich</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears" target="_blank" rel="noopener">European banks shut off online services as cyberattacks surge</a></h3>
+    <div class="meta">Recorded Future (Blog) · Thu, 31 Dec 2026 11:00:00 GMT</div>
+    <p>At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread ...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://cms.therecord.media/uploads/paul_campbell_BTV_Mk_Bwi_T88_unsplash_76264f7989.jpg" alt="preview">
+  <div>
+    <h3><a href="https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades" target="_blank" rel="noopener">Intelligence and security agencies specify four cryptologic algorithms that need attention now</a></h3>
+    <div class="meta">Recorded Future (Blog) · Wed, 30 Dec 2026 22:00:00 GMT</div>
+    <p>The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Detection-hunting.png" alt="preview">
+  <div>
+    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/" target="_blank" rel="noopener">Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks</a></h3>
+    <div class="meta">Microsoft Security Blog · Wed, 30 Dec 2026 21:00:00 +0000</div>
+    <p>Explore how Microsoft Perception and Microsoft Defender apply to the latest threats reported by Microsoft Threat Intelligence, like Storm-3429.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://isc.sans.edu/diaryimages/images/IMG_1541.JPG" alt="preview">
+  <div>
+    <h3><a href="https://isc.sans.edu/diary/rss/33662" target="_blank" rel="noopener">People Remember how you Make them Feel, (Wed, Dec 30th)</a></h3>
+    <div class="meta">SANS Internet Storm Center · Wed, 30 Dec 2026 15:45:03 GMT</div>
+    <p>People Remember how you Make them Feel, Author: Richard Porter</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17358b24801338e1/6b256f308552d0afff29ee2c/africa-and-latin-america-blue-graphic-imageBROKER-shutterstock.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation" target="_blank" rel="noopener">Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates</a></h3>
+    <div class="meta">Dark Reading · Wed, 30 Dec 2026 14:00:00 GMT</div>
+    <p>The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations on average each week.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Eight Known Exploited Vulnerabilities to Catalog</a></h3>
+    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Wed, 30 Dec 26 12:00:00 +0000</div>
+    <p>CISA has added eight new vulnerabilities to its KEV Catalog, based on evidence of active exploitation.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5c9765566beff374/6b25c03205416f185314b7c7/global1800_NicoElNino_GettyImages.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <div>
+    <h3><a href="https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac" target="_blank" rel="noopener">Why One-Size-Fits-All AI Governance Fails in APAC</a></h3>
+    <div class="meta">Dark Reading · Wed, 30 Dec 2026 02:00:00 GMT</div>
+    <p>Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;A, IQSIGHT&#x27;s Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://krebsonsecurity.com/b-flashpoint/5.png" alt="preview">
+  <div>
+    <h3><a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/" target="_blank" rel="noopener">Happy 17th Birthday to KrebsOnSecurity.com</a></h3>
+    <div class="meta">Krebs on Security · Tue, 29 Dec 2026 23:17:21 +0000</div>
+    <p>Image: Shutterstock.com. KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring...</p>
   </div>
 </li>
 <li class="card">
@@ -59,27 +155,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://cms.therecord.media/uploads/ave_calvar_8_8xu_Jp8_M_unsplash_a03b8ab318.jpg" alt="preview">
+  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
   <div>
-    <h3><a href="https://therecord.media/citrix-cyberattack-breach-cloud" target="_blank" rel="noopener">Citrix says breach exposed customers’ device management credentials</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 13:30:00 GMT</div>
-    <p>Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/Yale_New_Haven_Hospital_1_a8b733c22b.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach" target="_blank" rel="noopener">Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 13:27:00 GMT</div>
-    <p>The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor ...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://cms.therecord.media/uploads/FSB_Moscow_37efaae36d.jpg" alt="preview">
-  <div>
-    <h3><a href="https://therecord.media/russia-ukraine-cyber-arrest-fsb" target="_blank" rel="noopener">Russia arrests cybersecurity executive suspected of spying for Ukraine</a></h3>
-    <div class="meta">Recorded Future (Blog) · Tue, 29 Dec 2026 13:00:00 GMT</div>
-    <p>Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.</p>
+    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Four Known Exploited Vulnerabilities to Catalog</a></h3>
+    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Tue, 29 Dec 26 12:00:00 +0000</div>
+    <p>CISA has added four new vulnerabilities to its KEV Catalog, based on evidence of active exploitation.</p>
   </div>
 </li>
 <li class="card">
@@ -235,11 +315,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations" target="_blank" rel="noopener">Identity Security 2027: Four Predictions and Recommendations</a></h3>
     <div class="meta">Dark Reading · Tue, 22 Dec 2026 21:30:16 GMT</div>
-    <p>Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.</p>
+    <p>Agentic AI adoption and identity security risks, SOC-identity team collaboration, and platform consolidation — my identity security predictions for 2027.</p>
   </div>
 </li>
 <li class="card">
@@ -291,7 +371,7 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://krebsonsecurity.com/b-spycloud/1.png" alt="preview">
+  <img src="https://krebsonsecurity.com/b-spycloud/5.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" target="_blank" rel="noopener">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a></h3>
     <div class="meta">Krebs on Security · Mon, 21 Dec 2026 23:05:56 +0000</div>
@@ -339,14 +419,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://isc.sans.edu/diaryimages/images/Alain_Jesulus_pic1.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33644" target="_blank" rel="noopener">How One Script Turned Thousands of Honeypot Events Into Attack Observations &amp;#x5b;Guest Diary&amp;#x5d;, (Mon, Dec 21st)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Mon, 21 Dec 2026 12:07:47 GMT</div>
-    <p>How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], Author: Guy Bruneau</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://icons.duckduckgo.com/ip3/www.darkreading.com.ico" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix" target="_blank" rel="noopener">Hollie Hennessy: OT has no air gap. Here&#x27;s what leaders must fix</a></h3>
@@ -371,19 +443,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://isc.sans.edu/images/logos/isc/large.png" alt="preview">
-  <div>
-    <h3><a href="https://isc.sans.edu/diary/rss/33642" target="_blank" rel="noopener">ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)</a></h3>
-    <div class="meta">SANS Internet Storm Center · Mon, 21 Dec 2026 02:05:17 GMT</div>
-    <p>ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, Author: Johannes Ullrich</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
+  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt="preview">
   <div>
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption" target="_blank" rel="noopener">Hackers Hit 2 Polish Energy Companies, Cause Disruption</a></h3>
     <div class="meta">Dark Reading · Fri, 18 Dec 2026 21:36:22 GMT</div>
-    <p>Governments are warning that major attacks on critical infrastructure targets like Poland&#x27;s will grow more and more common in the AI era.</p>
+    <p>Governments are warning that major infrastructure attacks like Poland&#x27;s will grow more and more common in the AI era.</p>
   </div>
 </li>
 <li class="card">
@@ -435,11 +499,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds 10 Known Exploited Vulnerabilities to Catalog</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Fri, 18 Dec 26 12:00:00 +0000</div>
-    <p>CISA has added 10 new vulnerabilities to its KEV Catalog, based on evidence of active exploitation.</p>
+    <div class="meta">CISA Alerts · Fri, 18 Dec 26 12:00:00 +0000</div>
+    <p>CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command I...</p>
   </div>
 </li>
 <li class="card">
@@ -467,26 +531,26 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Malware-ransomware-1.jpg" alt="preview">
+  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-35.webp" alt="preview">
   <div>
     <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/" target="_blank" rel="noopener">How Project Hyenas found a missing reference in ksmbd</a></h3>
     <div class="meta">Microsoft Security Blog · Thu, 17 Dec 2026 21:07:16 +0000</div>
-    <p>Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel&#x27;s SMB server.</p>
+    <p>In this article A tree becomes visible before it is ready Project Hyenas follows the pointer across the return Logoff waits on one channel KASAN records a four-byte read The patch gives the creator a reference A lock can protect a table ...</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03" target="_blank" rel="noopener">Inductive Automation Ignition</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account&#x27;s permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gatewa...</p>
   </div>
 </li>
 <li class="card">
-  <img src="https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png" alt="preview">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05" target="_blank" rel="noopener">Lantronix Inc. EDS5000</a></h3>
-    <div class="meta">Cybersecurity and Infrastructure Security Agency CISA · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of ...</p>
   </div>
 </li>
@@ -549,14 +613,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04" target="_blank" rel="noopener">LPD-MAX LPD-503</a></h3>
-    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device&#x27;s network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 ver...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
-  <div>
     <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06" target="_blank" rel="noopener">Netis Systems MW5360</a></h3>
     <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti...</p>
@@ -568,6 +624,14 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02" target="_blank" rel="noopener">Oxford Instruments Imaris Viewer</a></h3>
     <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
     <p>View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11....</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04" target="_blank" rel="noopener">LPD-MAX LPD-503</a></h3>
+    <div class="meta">CISA Alerts · Thu, 17 Dec 26 12:00:00 +0000</div>
+    <p>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device&#x27;s network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 ver...</p>
   </div>
 </li>
 <li class="card">
@@ -685,57 +749,9 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17" target="_blank" rel="noopener">Siemens WIBU CodeMeter Runtime</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03" target="_blank" rel="noopener">Schneider Electric Google Brotli Decoder</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has release...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12" target="_blank" rel="noopener">Siemens SICAM FCM Configurator</a></h3>
-    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigation...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15" target="_blank" rel="noopener">Siemens SIMATIC S7-1500</a></h3>
-    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially ...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14" target="_blank" rel="noopener">Siemens SIMATIC S7 PLCs Web Server</a></h3>
-    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devic...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Two Known Exploited Vulnerabilities to Catalog</a></h3>
-    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01" target="_blank" rel="noopener">Advance Care IP Nurse Call System</a></h3>
-    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System ...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
-  <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06" target="_blank" rel="noopener">Siemens Building X Access for Android/iOS</a></h3>
-    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affecte...</p>
+    <p>View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts sev...</p>
   </div>
 </li>
 <li class="card">
@@ -749,9 +765,9 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05" target="_blank" rel="noopener">Schneider Electric PowerLogic Engineering Suite</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13" target="_blank" rel="noopener">Siemens SIMATIC S7 PLCs Web Server</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control ...</p>
+    <p>View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes thr...</p>
   </div>
 </li>
 <li class="card">
@@ -765,25 +781,57 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13" target="_blank" rel="noopener">Siemens SIMATIC S7 PLCs Web Server</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05" target="_blank" rel="noopener">Schneider Electric PowerLogic Engineering Suite</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes thr...</p>
+    <p>View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control ...</p>
   </div>
 </li>
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04" target="_blank" rel="noopener">Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17" target="_blank" rel="noopener">Siemens WIBU CodeMeter Runtime</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply...</p>
+    <p>View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has release...</p>
   </div>
 </li>
 <li class="card">
   <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
   <div>
-    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03" target="_blank" rel="noopener">Schneider Electric Google Brotli Decoder</a></h3>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06" target="_blank" rel="noopener">Siemens Building X Access for Android/iOS</a></h3>
     <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
-    <p>View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts sev...</p>
+    <p>View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affecte...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA Adds Two Known Exploited Vulnerabilities to Catalog</a></h3>
+    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
+    <p>CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14" target="_blank" rel="noopener">Siemens SIMATIC S7 PLCs Web Server</a></h3>
+    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
+    <p>View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devic...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15" target="_blank" rel="noopener">Siemens SIMATIC S7-1500</a></h3>
+    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
+    <p>View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially ...</p>
+  </div>
+</li>
+<li class="card">
+  <img src="https://www.cisa.gov/themes/custom/cisa/images/cisa-logo.svg" alt="preview">
+  <div>
+    <h3><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12" target="_blank" rel="noopener">Siemens SICAM FCM Configurator</a></h3>
+    <div class="meta">CISA Alerts · Tue, 15 Dec 26 12:00:00 +0000</div>
+    <p>View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigation...</p>
   </div>
 </li>
 <li class="card">
@@ -800,14 +848,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans" target="_blank" rel="noopener">StormBamboo Uses Nepali Disaster to Phish Tibetans</a></h3>
     <div class="meta">Dark Reading · Mon, 14 Dec 2026 20:49:59 GMT</div>
     <p>The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-25.webp" alt="preview">
-  <div>
-    <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" target="_blank" rel="noopener">Agentic offensive framework used in software supply chain attack affecting hundreds</a></h3>
-    <div class="meta">Microsoft Security Blog · Mon, 14 Dec 2026 18:45:07 +0000</div>
-    <p>In this article Attack chain overview Use of an agentic offensive framework Technical analysis Mitigation, protection, and response recommendations Indicators of Compromise (IOCs) In early December 2026, Microsoft Threat Intelligence inv...</p>
   </div>
 </li>
 <li class="card">
@@ -835,43 +875,11 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
   </div>
 </li>
 <li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist" target="_blank" rel="noopener">GitHub Tightens Security for Development Workflows, but Threats Persist</a></h3>
-    <div class="meta">Dark Reading · Fri, 11 Dec 2026 18:24:17 GMT</div>
-    <p>GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.</p>
-  </div>
-</li>
-<li class="card">
   <img src="https://krebsonsecurity.com/wp-content/uploads/2026/12/cryptomus-heleket-appeal.png" alt="preview">
   <div>
     <h3><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/" target="_blank" rel="noopener">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a></h3>
     <div class="meta">Krebs on Security · Fri, 11 Dec 2026 13:07:34 +0000</div>
     <p>Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks sin...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games" target="_blank" rel="noopener">Researchers Trick Offensive AI Agents Into Playing Video Games</a></h3>
-    <div class="meta">Dark Reading · Thu, 10 Dec 2026 21:43:49 GMT</div>
-    <p>The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage" target="_blank" rel="noopener">Who Knew DNA Could Secure Data Storage?</a></h3>
-    <div class="meta">Dark Reading · Thu, 10 Dec 2026 20:38:29 GMT</div>
-    <p>New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" alt="preview">
-  <div>
-    <h3><a href="https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk" target="_blank" rel="noopener">Sharing Isn&#x27;t Caring: Break One System, Chill a Whole Industry</a></h3>
-    <div class="meta">Dark Reading · Thu, 10 Dec 2026 19:38:50 GMT</div>
-    <p>Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.</p>
   </div>
 </li>
 <li class="card">
@@ -920,14 +928,6 @@ _Feeds: 8 | Items: 115 | Keyword filter: none_
     <h3><a href="https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/" target="_blank" rel="noopener">Microsoft Fixes Nearly 1,100 Security Vulnerabilities</a></h3>
     <div class="meta">Krebs on Security · Tue, 10 Nov 2026 21:55:03 +0000</div>
     <p>Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month’s Patch Tuesday addresses 63 critical flaws — including...</p>
-  </div>
-</li>
-<li class="card">
-  <img src="https://krebsonsecurity.com/wp-content/uploads/2026/11/synthient-whitehouse.png" alt="preview">
-  <div>
-    <h3><a href="https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/" target="_blank" rel="noopener">Want to Rent an Internet Address at the White House?</a></h3>
-    <div class="meta">Krebs on Security · Thu, 05 Nov 2026 04:36:17 +0000</div>
-    <p>Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services ...</p>
   </div>
 </li>
 </ul>
